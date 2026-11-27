@@ -1,0 +1,30 @@
+{
+  "name": "mcp-practice",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently -n client,server -c cyan,magenta \"vite\" \"node server/index.js\"",
+    "dev:server": "node server/index.js",
+    "mcp:orders": "node server/mcp/order-server.js",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
+    "mongoose": "^9.13.1",
+    "openai": "^7.65.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "vite": "^8.4.0"
+  }
+}
