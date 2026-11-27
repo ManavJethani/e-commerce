@@ -79,10 +79,10 @@ async function serveClient(request, response) {
   }
 }
 
-createServer(async (request, response) => {
+export async function handleRequest(request, response) {
   const url = new URL(request.url, `http://${request.headers.host}`);
 
-  if (url.pathname === "/mcp") {
+  if (url.pathname === "/mcp" || url.pathname === "/api/mcp") {
     return orderMcpTransport.handleRequest(request, response);
   }
 
@@ -148,4 +148,8 @@ createServer(async (request, response) => {
 
   if (request.method === "GET") return serveClient(request, response);
   sendJson(response, 404, { error: "Not found" });
-}).listen(port, () => console.log(`Server listening on http://localhost:${port}`));
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  createServer(handleRequest).listen(port, () => console.log(`Server listening on http://localhost:${port}`));
+}
