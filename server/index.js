@@ -16,8 +16,6 @@ dotenv.config({ path: join(projectRoot, ".env") });
 const port = Number(process.env.PORT || 3001);
 const client = process.env.OPENAI_API_KEY ? new OpenAI() : null;
 const clientDist = join(projectRoot, "client", "dist");
-const orderMcpTransport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
-await createOrderMcpServer().connect(orderMcpTransport);
 const mimeTypes = {
   ".css": "text/css", ".html": "text/html", ".js": "text/javascript",
   ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png",
@@ -83,7 +81,10 @@ export async function handleRequest(request, response) {
   const url = new URL(request.url, `http://${request.headers.host}`);
 
   if (url.pathname === "/mcp" || url.pathname === "/api/mcp") {
-    return orderMcpTransport.handleRequest(request, response);
+    const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
+    await createOrderMcpServer().connect(transport);
+    const parsedBody = "body" in request ? request.body : undefined;
+    return transport.handleRequest(request, response, parsedBody);
   }
 
   if (request.method === "GET" && url.pathname.startsWith("/api/orders/")) {
