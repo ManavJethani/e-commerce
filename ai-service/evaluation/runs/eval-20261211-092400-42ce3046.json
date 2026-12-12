@@ -1,0 +1,140 @@
+{
+  "run_id": "eval-20261211-092400-42ce3046",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-11T09:24:00.063959+00:00",
+  "category_filter": "order_lookup",
+  "judge_enabled": true,
+  "retrieval_only": false,
+  "requested_limit": 10,
+  "results": [
+    {
+      "case_id": "eval-order-01",
+      "category": "order_lookup",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "orderNumber": "SAMPLE-1795771477485-05"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "SAMPLE-1795771477485-05",
+            "status": "CANCELLED"
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "eval-order-02",
+      "category": "order_lookup",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "orderNumber": "ORD-DOES-NOT-EXIST"
+          },
+          "ok": false,
+          "error": "No order found"
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "eval-order-03",
+      "category": "order_lookup",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "orderNumber": "ORD-FIXTURE-PLACED"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "ORD-FIXTURE-PLACED",
+            "status": "PLACED"
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "eval-order-04",
+      "category": "order_lookup",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "orderNumber": "ORD-FIXTURE-SHIPPED"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "ORD-FIXTURE-SHIPPED",
+            "status": "SHIPPED"
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "eval-order-05",
+      "category": "order_lookup",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "orderNumber": "ORD-FIXTURE-DELIVERED"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "ORD-FIXTURE-DELIVERED",
+            "status": "DELIVERED"
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "eval-order-06",
+      "category": "order_lookup",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    }
+  ],
+  "summary": {
+    "total_cases": 6,
+    "completed": 0,
+    "failed": 6,
+    "success_rate": 0.0
+  }
+}

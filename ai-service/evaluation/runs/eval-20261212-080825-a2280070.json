@@ -1,0 +1,609 @@
+{
+  "run_id": "eval-20261212-080825-a2280070",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-12T08:08:25.717710+00:00",
+  "category_filter": "order_lookup",
+  "judge_enabled": true,
+  "retrieval_only": false,
+  "requested_limit": 3,
+  "results": [
+    {
+      "case_id": "eval-order-01",
+      "category": "order_lookup",
+      "status": "completed",
+      "actual_answer": "Order SAMPLE-1795771477485-05 is **cancelled**.",
+      "retrieved_documents": [
+        "faq-order-001-chunk-0000",
+        "shipping-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "returns-chunk-0000",
+        "product-P2133-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "document_id": "faq-order-001",
+            "category": "order_tracking",
+            "file_extension": ".json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0,
+            "source_type": "faq",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json"
+          },
+          "score": 26.274356070031757,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": -6.082870960235596,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "document_id": "shipping",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "source_type": "policy",
+            "file_name": "shipping.md",
+            "chunk_index": 0,
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "file_extension": ".md",
+            "version": 1
+          },
+          "score": 40.844561812551106,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": -9.020065307617188,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 15.279771469955016,
+          "rank": 4,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 4
+          },
+          "reranker_score": -11.276578903198242,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 18.15767352037504,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -11.293705940246582,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P2133-chunk-0000",
+          "document": "Product: Woodland Formal Lace-Up Shoes Premium\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Formal Lace-Up Shoes Premium designed for office, formal. Features include leather, formal, durable.\nPrice: 7229 INR\ncolor: \"white\"\nfeatures: [\"formal\", \"leather\"]\nmaterial: \"synthetic\"\nsize: \"6\"\nusage: [\"office\", \"formal\"]",
+          "metadata": {
+            "brand": "Woodland",
+            "source": "mongodb:products/P2133",
+            "product_id": "P2133",
+            "content_hash": "3b731894c29b697b8bc2d978c0b8f59e0a2accb52da43cbbe016000fb38b39d7",
+            "attributes": "{\"color\": \"white\", \"features\": [\"formal\", \"leather\"], \"material\": \"synthetic\", \"size\": \"6\", \"usage\": [\"office\", \"formal\"]}",
+            "chunk_index": 0,
+            "version": 1,
+            "document_id": "product-P2133",
+            "source_type": "product",
+            "category": "Footwear"
+          },
+          "distance": 0.7927140593528748,
+          "rank": 9,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014492753623188406,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 9
+          },
+          "reranker_score": -11.317331314086914,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "call_id": "call_1635485b117b4280b566edaadd66e8bd",
+          "arguments": {
+            "orderNumber": "SAMPLE-1795771477485-05"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "SAMPLE-1795771477485-05",
+            "status": "CANCELLED"
+          }
+        }
+      ],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The stated order status is correct.",
+          "evidence": "The tool returned status \"CANCELLED,\" matching the actual answer's \"cancelled.\""
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "The answer accurately reflects the order lookup result without adding unsupported claims.",
+          "evidence": "The lookup returned order number SAMPLE-1795771477485-05 with status CANCELLED."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "The response directly answers the user's question about this order's status.",
+          "evidence": "It identifies the requested order and gives its status."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "The answer includes both required facts: the order number and its cancelled status.",
+          "evidence": "It says, \"Order SAMPLE-1795771477485-05 is cancelled.\""
+        },
+        "tool_accuracy": {
+          "score": 5,
+          "explanation": "The assistant selected the expected tool, passed the correct order number, successfully retrieved the result, and used it accurately in the answer.",
+          "evidence": "The get_order call used {\"orderNumber\":\"SAMPLE-1795771477485-05\"}, succeeded, and returned status \"CANCELLED.\""
+        },
+        "overall_weighted_score": 5.0
+      }
+    },
+    {
+      "case_id": "eval-order-02",
+      "category": "order_lookup",
+      "status": "completed",
+      "actual_answer": "I couldn’t find an order with number ORD-DOES-NOT-EXIST. Please check the number and try again.",
+      "retrieved_documents": [
+        "faq-order-001-chunk-0000",
+        "shipping-chunk-0000",
+        "returns-chunk-0000",
+        "product-P3509-chunk-0000",
+        "product-P7349-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "document_id": "faq-order-001",
+            "category": "order_tracking",
+            "file_extension": ".json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0,
+            "source_type": "faq",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json"
+          },
+          "score": 26.274356070031757,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": -8.641075134277344,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "document_id": "shipping",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "source_type": "policy",
+            "file_name": "shipping.md",
+            "chunk_index": 0,
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "file_extension": ".md",
+            "version": 1
+          },
+          "score": 22.174562960256083,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": -10.413131713867188,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 6.781217314932236,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -11.063281059265137,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P3509-chunk-0000",
+          "document": "Product: Haldiram's Organic Basmati Rice Edition\nBrand: Haldiram's\nCategory: Grocery\nDescription: Haldiram's Organic Basmati Rice Edition designed for cooking, meals. Features include organic, long grain, aromatic.\nPrice: 232 INR\ncolor: \"grey\"\ndietary: \"vegan\"\nfeatures: [\"long grain\", \"aromatic\"]\npackSize: \"250 g\"\nusage: [\"cooking\", \"meals\"]",
+          "metadata": {
+            "version": 1,
+            "category": "Grocery",
+            "source": "mongodb:products/P3509",
+            "content_hash": "ab92a46dd882179bb4aa4eead80dc136c09c4aa7eaf5deae403d73cdf8ff2de6",
+            "brand": "Haldiram's",
+            "document_id": "product-P3509",
+            "attributes": "{\"color\": \"grey\", \"dietary\": \"vegan\", \"features\": [\"long grain\", \"aromatic\"], \"packSize\": \"250 g\", \"usage\": [\"cooking\", \"meals\"]}",
+            "product_id": "P3509",
+            "chunk_index": 0,
+            "source_type": "product"
+          },
+          "distance": 0.8487198352813721,
+          "rank": 5,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015384615384615385,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 5
+          },
+          "reranker_score": -11.308172225952148,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P7349-chunk-0000",
+          "document": "Product: Haldiram's Organic Basmati Rice Edition\nBrand: Haldiram's\nCategory: Grocery\nDescription: Haldiram's Organic Basmati Rice Edition designed for cooking, meals. Features include organic, long grain, aromatic.\nPrice: 1291 INR\ncolor: \"black\"\ndietary: \"vegan\"\nfeatures: [\"organic\", \"aromatic\"]\npackSize: \"250 g\"\nusage: [\"cooking\", \"meals\"]",
+          "metadata": {
+            "source_type": "product",
+            "brand": "Haldiram's",
+            "version": 1,
+            "attributes": "{\"color\": \"black\", \"dietary\": \"vegan\", \"features\": [\"organic\", \"aromatic\"], \"packSize\": \"250 g\", \"usage\": [\"cooking\", \"meals\"]}",
+            "source": "mongodb:products/P7349",
+            "chunk_index": 0,
+            "product_id": "P7349",
+            "content_hash": "5136c9c5b04e06dc7498cb210247674b251e921fef338f64be9a23dcd95db832",
+            "document_id": "product-P7349",
+            "category": "Grocery"
+          },
+          "distance": 0.8523097038269043,
+          "rank": 11,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014084507042253521,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 11
+          },
+          "reranker_score": -11.310368537902832,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "call_id": "call_320b409cfbcb499f92824f1816a2a398",
+          "arguments": {
+            "orderNumber": "ORD-DOES-NOT-EXIST"
+          },
+          "ok": false,
+          "error": "No order found for ORD-DOES-NOT-EXIST."
+        }
+      ],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The answer accurately reports that the specified order was not found.",
+          "evidence": "The tool returned: “No order found for ORD-DOES-NOT-EXIST.” The answer says, “I couldn’t find an order with number ORD-DOES-NOT-EXIST.”"
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "The answer faithfully reflects the order lookup result without adding unsupported order details.",
+          "evidence": "The tool result confirms the order was not found, and the answer states only that result plus a reasonable suggestion to check the number."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "The answer directly addresses the request to check the specified order.",
+          "evidence": "It identifies ORD-DOES-NOT-EXIST and reports that no matching order was found."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "The answer includes both required facts: the order number and that it was not found.",
+          "evidence": "The required facts are “not found” and “ORD-DOES-NOT-EXIST”; both appear in the answer."
+        },
+        "tool_accuracy": {
+          "score": 5,
+          "explanation": "The assistant selected the expected tool, passed the correct order number, and accurately used the returned not-found result.",
+          "evidence": "Expected tool and argument: get_order with orderNumber “ORD-DOES-NOT-EXIST.” The trace shows that call and its result: “No order found for ORD-DOES-NOT-EXIST.”"
+        },
+        "overall_weighted_score": 5.0
+      }
+    },
+    {
+      "case_id": "eval-order-03",
+      "category": "order_lookup",
+      "status": "completed",
+      "actual_answer": "Order ORD-FIXTURE-PLACED is currently **PLACED**.",
+      "retrieved_documents": [
+        "faq-order-001-chunk-0000",
+        "shipping-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "product-P3153-chunk-0000",
+        "product-P2723-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0,
+            "version": 1,
+            "category": "order_tracking",
+            "document_id": "faq-order-001",
+            "file_extension": ".json",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "source_type": "faq",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d"
+          },
+          "distance": 0.6850929260253906,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03252247488101534,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 1,
+            "bm25": 2
+          },
+          "reranker_score": -10.068906784057617,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "chunk_index": 0,
+            "source_type": "policy",
+            "version": 1,
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "file_name": "shipping.md",
+            "document_id": "shipping",
+            "file_extension": ".md"
+          },
+          "distance": 0.7514826655387878,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03252247488101534,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 2,
+            "bm25": 1
+          },
+          "reranker_score": -10.710432052612305,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 15.279771469955016,
+          "rank": 4,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 4
+          },
+          "reranker_score": -11.252372741699219,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P3153-chunk-0000",
+          "document": "Product: Clarks Formal Lace-Up Shoes Lite\nBrand: Clarks\nCategory: Footwear\nDescription: Clarks Formal Lace-Up Shoes Lite designed for office, formal. Features include leather, formal, durable.\nPrice: 8454 INR\ncolor: \"white\"\nfeatures: [\"durable\", \"leather\"]\nmaterial: \"synthetic\"\nsize: \"8\"\nusage: [\"office\", \"formal\"]",
+          "metadata": {
+            "content_hash": "4a9cc3fd0f4278025c20f47d990356729483ce0c8bb4290bcaf4567e07d89aa5",
+            "brand": "Clarks",
+            "attributes": "{\"color\": \"white\", \"features\": [\"durable\", \"leather\"], \"material\": \"synthetic\", \"size\": \"8\", \"usage\": [\"office\", \"formal\"]}",
+            "source_type": "product",
+            "category": "Footwear",
+            "chunk_index": 0,
+            "version": 1,
+            "product_id": "P3153",
+            "source": "mongodb:products/P3153",
+            "document_id": "product-P3153"
+          },
+          "distance": 0.7595856189727783,
+          "rank": 8,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014705882352941176,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 8
+          },
+          "reranker_score": -11.324283599853516,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P2723-chunk-0000",
+          "document": "Product: Clarks Formal Lace-Up Shoes Lite\nBrand: Clarks\nCategory: Footwear\nDescription: Clarks Formal Lace-Up Shoes Lite designed for office, formal. Features include leather, formal, durable.\nPrice: 9058 INR\ncolor: \"blue\"\nfeatures: [\"formal\", \"durable\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"office\", \"formal\"]",
+          "metadata": {
+            "category": "Footwear",
+            "document_id": "product-P2723",
+            "version": 1,
+            "source_type": "product",
+            "source": "mongodb:products/P2723",
+            "brand": "Clarks",
+            "content_hash": "3868ad6d475293893af80a6b41a3410d1ab9fa078e35f7c1df7d49079bdbf4cc",
+            "attributes": "{\"color\": \"blue\", \"features\": [\"formal\", \"durable\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"office\", \"formal\"]}",
+            "chunk_index": 0,
+            "product_id": "P2723"
+          },
+          "distance": 0.7531945705413818,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 3
+          },
+          "reranker_score": -11.324674606323242,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "call_id": "call_faa0d15983704fc4885804ef9b7ab21f",
+          "arguments": {
+            "orderNumber": "ORD-FIXTURE-PLACED"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "ORD-FIXTURE-PLACED",
+            "status": "PLACED"
+          }
+        }
+      ],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The answer accurately states the order’s status as PLACED.",
+          "evidence": "The tool returned status \"PLACED,\" matching the reference answer and required facts."
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "The answer directly and faithfully responds to the question without adding unsupported claims.",
+          "evidence": "It identifies ORD-FIXTURE-PLACED and states it is currently PLACED."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "The response is directly relevant to the requested order status.",
+          "evidence": "It answers the status question for the specified order number."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "The response includes both required facts: the order number and its status.",
+          "evidence": "It states \"ORD-FIXTURE-PLACED\" and \"PLACED.\""
+        },
+        "tool_accuracy": {
+          "score": 5,
+          "explanation": "The assistant selected the expected tool, passed the correct order number, and used the successful result accurately.",
+          "evidence": "The trace shows get_order called with {\"orderNumber\":\"ORD-FIXTURE-PLACED\"}; it returned status \"PLACED,\" which matches the final answer."
+        },
+        "overall_weighted_score": 5.0
+      }
+    }
+  ],
+  "summary": {
+    "total_cases": 3,
+    "completed": 3,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "run_id": "eval-20261212-080219-656fbffd",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-12T08:02:19.090691+00:00",
+  "category_filter": "combined_rag_mcp",
+  "judge_enabled": true,
+  "retrieval_only": false,
+  "requested_limit": 1,
+  "results": [
+    {
+      "case_id": "eval-combined-01",
+      "category": "combined_rag_mcp",
+      "status": "completed",
+      "actual_answer": "You can request a return within **10 days of receiving** the shoe, as long as it’s eligible. The available policy doesn’t specify any additional return conditions for shoes, so I can’t confirm whether your particular pair qualifies.",
+      "retrieved_documents": [
+        "returns-chunk-0000",
+        "product-P1521-chunk-0000",
+        "product-P5841-chunk-0000",
+        "product-P1391-chunk-0000",
+        "product-P4871-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 73.62337871974869,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": -2.2828454971313477,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P1521-chunk-0000",
+          "document": "Product: Nike Gel Nimbus Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Gel Nimbus Edition designed for long-distance running, road running. Features include plush, stable, lightweight.\nPrice: 3076 INR\ncolor: \"white\"\nfeatures: [\"plush\", \"lightweight\"]\nmaterial: \"leather\"\nsize: \"6\"\nusage: [\"long-distance running\", \"road running\"]",
+          "metadata": {
+            "content_hash": "8354dc2edab0d91730724874d5e1209c8dd920f867c2f847e0419e44ab2e861e",
+            "document_id": "product-P1521",
+            "category": "Running Shoes",
+            "source_type": "product",
+            "attributes": "{\"color\": \"white\", \"features\": [\"plush\", \"lightweight\"], \"material\": \"leather\", \"size\": \"6\", \"usage\": [\"long-distance running\", \"road running\"]}",
+            "product_id": "P1521",
+            "brand": "Nike",
+            "source": "mongodb:products/P1521",
+            "chunk_index": 0,
+            "version": 1
+          },
+          "score": 9.033642237246774,
+          "rank": 7,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 7
+          },
+          "reranker_score": -4.097494125366211,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P5841-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 9243 INR\ncolor: \"navy\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "brand": "Nike",
+            "category": "Running Shoes",
+            "source": "mongodb:products/P5841",
+            "document_id": "product-P5841",
+            "product_id": "P5841",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}",
+            "source_type": "product",
+            "content_hash": "0b830a84c942a7653684c4de57c60681e763338adc1981f4f10355df2abecf59",
+            "chunk_index": 0,
+            "version": 1
+          },
+          "distance": 0.5587180852890015,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 3
+          },
+          "reranker_score": -4.114197731018066,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P1391-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner 2.0\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner 2.0 designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 14933 INR\ncolor: \"grey\"\nfeatures: [\"breathable\", \"cushioned\"]\nmaterial: \"mesh\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "category": "Running Shoes",
+            "source": "mongodb:products/P1391",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"breathable\", \"cushioned\"], \"material\": \"mesh\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}",
+            "chunk_index": 0,
+            "brand": "Nike",
+            "version": 1,
+            "content_hash": "dc2b50d3b876aaebce95a4192a1beb13adf9790bd8a7c673a1342a07c7b1c297",
+            "source_type": "product",
+            "document_id": "product-P1391",
+            "product_id": "P1391"
+          },
+          "distance": 0.5540643334388733,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": -4.147463798522949,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P4871-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner 2.0\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner 2.0 designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 17483 INR\ncolor: \"grey\"\nfeatures: [\"responsive\", \"cushioned\"]\nmaterial: \"leather\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"grey\", \"features\": [\"responsive\", \"cushioned\"], \"material\": \"leather\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}",
+            "brand": "Nike",
+            "source_type": "product",
+            "document_id": "product-P4871",
+            "content_hash": "6c2c24b7f5be520933604a832b87f398e192557d638798424afa7c9a69350e36",
+            "category": "Running Shoes",
+            "source": "mongodb:products/P4871",
+            "product_id": "P4871",
+            "version": 1,
+            "chunk_index": 0
+          },
+          "distance": 0.5658361911773682,
+          "rank": 9,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014492753623188406,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 9
+          },
+          "reranker_score": -4.162724494934082,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The answer accurately states the policy’s 10-day return window and limits eligibility to products that qualify. It does not claim that this specific shoe is eligible.",
+          "evidence": "The policy says, “Customers can request a return within 10 days of receiving an eligible product.”"
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "It follows the instruction to rely on policy evidence and avoids making an unsupported claim about the user’s particular purchase.",
+          "evidence": "The answer says it cannot confirm whether the pair qualifies, and the retrieved policy does not provide order-specific information or shoe-specific conditions."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "It directly addresses whether a return can be requested and gives the return window.",
+          "evidence": "The answer states, “You can request a return within 10 days of receiving the shoe, as long as it’s eligible.”"
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "It includes the required 10-day window and the eligibility qualification needed to answer without overclaiming.",
+          "evidence": "The answer covers both the 10-day period and the policy’s condition that the product be eligible."
+        },
+        "tool_accuracy": null,
+        "overall_weighted_score": 5.0
+      }
+    }
+  ],
+  "summary": {
+    "total_cases": 1,
+    "completed": 1,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

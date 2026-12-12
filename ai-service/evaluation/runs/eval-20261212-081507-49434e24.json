@@ -1,0 +1,1134 @@
+{
+  "run_id": "eval-20261212-081507-49434e24",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-12T08:15:07.800745+00:00",
+  "category_filter": "policies_faq",
+  "judge_enabled": false,
+  "retrieval_only": true,
+  "requested_limit": 7,
+  "results": [
+    {
+      "case_id": "eval-policy-01",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "returns-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "product-P5423-chunk-0000",
+        "product-P3803-chunk-0000",
+        "product-P5103-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 32.254646261181534,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": 2.6140735149383545,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 15.279771469955016,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -8.70205307006836,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P5423-chunk-0000",
+          "document": "Product: Woodland Running Slides\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Running Slides designed for casual, recovery. Features include soft, lightweight, slip-on.\nPrice: 3201 INR\ncolor: \"green\"\nfeatures: [\"slip-on\", \"lightweight\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"casual\", \"recovery\"]",
+          "metadata": {
+            "source_type": "product",
+            "version": 1,
+            "document_id": "product-P5423",
+            "source": "mongodb:products/P5423",
+            "category": "Footwear",
+            "product_id": "P5423",
+            "attributes": "{\"color\": \"green\", \"features\": [\"slip-on\", \"lightweight\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"casual\", \"recovery\"]}",
+            "chunk_index": 0,
+            "brand": "Woodland",
+            "content_hash": "a124267d9ef345ddb945080c94aadd0e0e3c8675052f38e67a99ca71084650d5"
+          },
+          "distance": 0.7701185941696167,
+          "rank": 4,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 4
+          },
+          "reranker_score": -11.140737533569336,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P3803-chunk-0000",
+          "document": "Product: Woodland Running Slides Edition\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Running Slides Edition designed for casual, recovery. Features include soft, lightweight, slip-on.\nPrice: 6264 INR\ncolor: \"navy\"\nfeatures: [\"lightweight\", \"soft\"]\nmaterial: \"leather\"\nsize: \"12\"\nusage: [\"casual\", \"recovery\"]",
+          "metadata": {
+            "version": 1,
+            "document_id": "product-P3803",
+            "source": "mongodb:products/P3803",
+            "product_id": "P3803",
+            "source_type": "product",
+            "category": "Footwear",
+            "chunk_index": 0,
+            "brand": "Woodland",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"lightweight\", \"soft\"], \"material\": \"leather\", \"size\": \"12\", \"usage\": [\"casual\", \"recovery\"]}",
+            "content_hash": "cca910b5d1923910500fb62263f08ccff51bab4f8f6abb5e78eb19edb5754ecc"
+          },
+          "distance": 0.7775769233703613,
+          "rank": 11,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014084507042253521,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 11
+          },
+          "reranker_score": -11.190630912780762,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P5103-chunk-0000",
+          "document": "Product: Woodland Running Slides 2.0\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Running Slides 2.0 designed for casual, recovery. Features include soft, lightweight, slip-on.\nPrice: 5842 INR\ncolor: \"grey\"\nfeatures: [\"lightweight\", \"soft\"]\nmaterial: \"mesh\"\nsize: \"9\"\nusage: [\"casual\", \"recovery\"]",
+          "metadata": {
+            "content_hash": "9f9b285724b49138ea758fe24d83b34f9825ee872b90994c614367313b59b069",
+            "category": "Footwear",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"lightweight\", \"soft\"], \"material\": \"mesh\", \"size\": \"9\", \"usage\": [\"casual\", \"recovery\"]}",
+            "brand": "Woodland",
+            "product_id": "P5103",
+            "source_type": "product",
+            "document_id": "product-P5103",
+            "version": 1,
+            "chunk_index": 0,
+            "source": "mongodb:products/P5103"
+          },
+          "distance": 0.7672543525695801,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": -11.198335647583008,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-02",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "faq-refund-001-chunk-0000",
+        "returns-chunk-0000",
+        "faq-order-001-chunk-0000",
+        "product-P9492-chunk-0000",
+        "product-P9102-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 61.17927463428869,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": 9.807997703552246,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 25.550941323342354,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": 5.614914417266846,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "document_id": "faq-order-001",
+            "category": "order_tracking",
+            "file_extension": ".json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0,
+            "source_type": "faq",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json"
+          },
+          "score": 11.488802201088152,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -11.136944770812988,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P9492-chunk-0000",
+          "document": "Product: H&M Relaxed Fit Resort Shirt Premium\nBrand: H&M\nCategory: Clothing\nDescription: H&M Relaxed Fit Resort Shirt Premium designed for casual, vacation. Features include relaxed fit, breathable, short sleeve.\nPrice: 1063 INR\ncolor: \"black\"\nfeatures: [\"relaxed fit\", \"breathable\"]\nfit: \"relaxed fit\"\nmaterial: \"polyester\"\nsize: \"S\"\nusage: [\"casual\", \"vacation\"]",
+          "metadata": {
+            "document_id": "product-P9492",
+            "version": 1,
+            "source": "mongodb:products/P9492",
+            "chunk_index": 0,
+            "source_type": "product",
+            "content_hash": "eef2ec9f1ba6a976e4ce703566715ef3558972ee1155c93bc21a54e6fe9ea5fd",
+            "product_id": "P9492",
+            "category": "Clothing",
+            "brand": "H&M",
+            "attributes": "{\"color\": \"black\", \"features\": [\"relaxed fit\", \"breathable\"], \"fit\": \"relaxed fit\", \"material\": \"polyester\", \"size\": \"S\", \"usage\": [\"casual\", \"vacation\"]}"
+          },
+          "distance": 0.8500623106956482,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": -11.277299880981445,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P9102-chunk-0000",
+          "document": "Product: H&M Relaxed Fit Resort Shirt Premium\nBrand: H&M\nCategory: Clothing\nDescription: H&M Relaxed Fit Resort Shirt Premium designed for casual, vacation. Features include relaxed fit, breathable, short sleeve.\nPrice: 1190 INR\ncolor: \"green\"\nfeatures: [\"short sleeve\", \"relaxed fit\"]\nfit: \"regular fit\"\nmaterial: \"linen\"\nsize: \"L\"\nusage: [\"casual\", \"vacation\"]",
+          "metadata": {
+            "chunk_index": 0,
+            "brand": "H&M",
+            "attributes": "{\"color\": \"green\", \"features\": [\"short sleeve\", \"relaxed fit\"], \"fit\": \"regular fit\", \"material\": \"linen\", \"size\": \"L\", \"usage\": [\"casual\", \"vacation\"]}",
+            "product_id": "P9102",
+            "document_id": "product-P9102",
+            "category": "Clothing",
+            "content_hash": "0ab763fa7145909842108927331beec2ec8a1216290d9450a5576431b1688d21",
+            "source": "mongodb:products/P9102",
+            "source_type": "product",
+            "version": 1
+          },
+          "distance": 0.8566275835037231,
+          "rank": 17,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.012987012987012988,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 17
+          },
+          "reranker_score": -11.278524398803711,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-03",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "faq-order-001-chunk-0000",
+        "shipping-chunk-0000",
+        "returns-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "product-P8487-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "file_name": "ecommerce_faq.json",
+            "source_type": "faq",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "chunk_index": 0,
+            "file_extension": ".json",
+            "category": "order_tracking",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "document_id": "faq-order-001"
+          },
+          "distance": 0.2396608591079712,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03278688524590164,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 1,
+            "bm25": 1
+          },
+          "reranker_score": 8.289199829101562,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "file_extension": ".md",
+            "version": 1,
+            "chunk_index": 0,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "source_type": "policy",
+            "file_name": "shipping.md",
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "document_id": "shipping"
+          },
+          "distance": 0.5646336078643799,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03225806451612903,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 2,
+            "bm25": 2
+          },
+          "reranker_score": 0.7354084849357605,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 6.128529087885407,
+          "rank": 4,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 4
+          },
+          "reranker_score": -10.301875114440918,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 10.879133971569642,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -10.526043891906738,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P8487-chunk-0000",
+          "document": "Product: Strauss Digital Fitness Tracker Lite\nBrand: Strauss\nCategory: Sports & Fitness\nDescription: Strauss Digital Fitness Tracker Lite designed for fitness, activity tracking. Features include GPS, heart-rate tracking, water-resistant.\nPrice: 6412 INR\ncolor: \"navy\"\nfeatures: [\"heart-rate tracking\", \"water-resistant\"]\nlevel: \"beginner\"\nusage: [\"fitness\", \"activity tracking\"]",
+          "metadata": {
+            "version": 1,
+            "source": "mongodb:products/P8487",
+            "document_id": "product-P8487",
+            "source_type": "product",
+            "category": "Sports & Fitness",
+            "brand": "Strauss",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"navy\", \"features\": [\"heart-rate tracking\", \"water-resistant\"], \"level\": \"beginner\", \"usage\": [\"fitness\", \"activity tracking\"]}",
+            "content_hash": "98e2463419c6f5fb162de14621af44aeb952382239c275693e7370c80f11716a",
+            "product_id": "P8487"
+          },
+          "distance": 0.7196265459060669,
+          "rank": 10,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014285714285714285,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 10
+          },
+          "reranker_score": -11.034069061279297,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-04",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "shipping-chunk-0000",
+        "faq-order-001-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "product-P1629-chunk-0000",
+        "product-P2052-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "document_id": "shipping",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "source_type": "policy",
+            "file_name": "shipping.md",
+            "chunk_index": 0,
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "file_extension": ".md",
+            "version": 1
+          },
+          "score": 25.70122930171555,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": -1.6003570556640625,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "document_id": "faq-order-001",
+            "category": "order_tracking",
+            "file_extension": ".json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0,
+            "source_type": "faq",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json"
+          },
+          "score": 11.488802201088152,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": -10.731636047363281,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 10.879133971569642,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -10.928518295288086,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P1629-chunk-0000",
+          "document": "Product: Amul Organic Basmati Rice\nBrand: Amul\nCategory: Grocery\nDescription: Amul Organic Basmati Rice designed for cooking, meals. Features include organic, long grain, aromatic.\nPrice: 2160 INR\ncolor: \"green\"\ndietary: \"organic\"\nfeatures: [\"aromatic\", \"long grain\"]\npackSize: \"2 kg\"\nusage: [\"cooking\", \"meals\"]",
+          "metadata": {
+            "content_hash": "ef7d1a8c2395809abdd5417804a9ce37e9e28f2e220a9304384e813f9a19f6a0",
+            "chunk_index": 0,
+            "version": 1,
+            "category": "Grocery",
+            "document_id": "product-P1629",
+            "brand": "Amul",
+            "source_type": "product",
+            "source": "mongodb:products/P1629",
+            "attributes": "{\"color\": \"green\", \"dietary\": \"organic\", \"features\": [\"aromatic\", \"long grain\"], \"packSize\": \"2 kg\", \"usage\": [\"cooking\", \"meals\"]}",
+            "product_id": "P1629"
+          },
+          "score": 4.068689143304997,
+          "rank": 5,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015384615384615385,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 5
+          },
+          "reranker_score": -11.259224891662598,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P2052-chunk-0000",
+          "document": "Product: H&M Regular Fit Cotton T-Shirt Lite\nBrand: H&M\nCategory: Clothing\nDescription: H&M Regular Fit Cotton T-Shirt Lite designed for casual, daily wear. Features include regular fit, cotton, short sleeve.\nPrice: 3741 INR\ncolor: \"navy\"\nfeatures: [\"short sleeve\", \"regular fit\"]\nfit: \"regular fit\"\nmaterial: \"denim\"\nsize: \"XL\"\nusage: [\"casual\", \"daily wear\"]",
+          "metadata": {
+            "source": "mongodb:products/P2052",
+            "brand": "H&M",
+            "category": "Clothing",
+            "source_type": "product",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"navy\", \"features\": [\"short sleeve\", \"regular fit\"], \"fit\": \"regular fit\", \"material\": \"denim\", \"size\": \"XL\", \"usage\": [\"casual\", \"daily wear\"]}",
+            "product_id": "P2052",
+            "document_id": "product-P2052",
+            "content_hash": "b026cf952e470583ad18a6dc6bf90a91f0733ac0504816635de5632353837572",
+            "version": 1
+          },
+          "distance": 0.828712522983551,
+          "rank": 7,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 7
+          },
+          "reranker_score": -11.266138076782227,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-05",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "shipping-chunk-0000",
+        "faq-order-001-chunk-0000",
+        "returns-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "product-P8122-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "file_extension": ".md",
+            "source_type": "policy",
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "file_name": "shipping.md",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "chunk_index": 0,
+            "version": 1,
+            "document_id": "shipping"
+          },
+          "distance": 0.39572393894195557,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03278688524590164,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 1,
+            "bm25": 1
+          },
+          "reranker_score": 6.653730869293213,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "version": 1,
+            "document_id": "faq-order-001",
+            "category": "order_tracking",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "file_extension": ".json",
+            "file_name": "ecommerce_faq.json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "source_type": "faq",
+            "chunk_index": 0
+          },
+          "distance": 0.6467459201812744,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 2
+          },
+          "reranker_score": -5.635339736938477,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "source_type": "policy",
+            "version": 1,
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "file_extension": ".md",
+            "file_name": "returns.md",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "distance": 0.6673702001571655,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03200204813108039,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 2
+          },
+          "reranker_score": -10.360269546508789,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "document_id": "faq-refund-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "chunk_index": 0,
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "category": "refunds",
+            "file_extension": ".json",
+            "version": 1
+          },
+          "score": 14.270936359789879,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -11.207019805908203,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P8122-chunk-0000",
+          "document": "Product: Levi's Regular Fit Cotton T-Shirt Premium\nBrand: Levi's\nCategory: Clothing\nDescription: Levi's Regular Fit Cotton T-Shirt Premium designed for casual, daily wear. Features include regular fit, cotton, short sleeve.\nPrice: 561 INR\ncolor: \"black\"\nfeatures: [\"cotton\", \"regular fit\"]\nfit: \"oversized\"\nmaterial: \"polyester\"\nsize: \"L\"\nusage: [\"casual\", \"daily wear\"]",
+          "metadata": {
+            "brand": "Levi's",
+            "source": "mongodb:products/P8122",
+            "chunk_index": 0,
+            "content_hash": "44756e6c3ba7fb76dcfea3b90cff4543c5b8cb954ecffa7efb24eb1dea3ec379",
+            "product_id": "P8122",
+            "attributes": "{\"color\": \"black\", \"features\": [\"cotton\", \"regular fit\"], \"fit\": \"oversized\", \"material\": \"polyester\", \"size\": \"L\", \"usage\": [\"casual\", \"daily wear\"]}",
+            "version": 1,
+            "source_type": "product",
+            "document_id": "product-P8122",
+            "category": "Clothing"
+          },
+          "distance": 0.7697025537490845,
+          "rank": 7,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 7
+          },
+          "reranker_score": -11.243793487548828,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-06",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "returns-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "faq-order-001-chunk-0000",
+        "shipping-chunk-0000",
+        "product-P2419-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md",
+            "file_name": "returns.md",
+            "file_extension": ".md",
+            "version": 1,
+            "document_id": "returns",
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "source_type": "policy",
+            "chunk_index": 0
+          },
+          "distance": 0.5678043365478516,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03252247488101534,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 2,
+            "bm25": 1
+          },
+          "reranker_score": -1.2203803062438965,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "category": "refunds",
+            "file_extension": ".json",
+            "document_id": "faq-refund-001",
+            "chunk_index": 0,
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_name": "ecommerce_faq.json",
+            "version": 1
+          },
+          "distance": 0.5589420795440674,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": -5.049549102783203,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "category": "order_tracking",
+            "document_id": "faq-order-001",
+            "source_type": "faq",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "version": 1,
+            "file_extension": ".json",
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0
+          },
+          "distance": 0.6385040283203125,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.031746031746031744,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 3
+          },
+          "reranker_score": -10.4390869140625,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "chunk_index": 0,
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "file_name": "shipping.md",
+            "version": 1,
+            "source_type": "policy",
+            "document_id": "shipping",
+            "file_extension": ".md"
+          },
+          "distance": 0.7735735177993774,
+          "rank": 4,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.031754032258064516,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 4,
+            "bm25": 2
+          },
+          "reranker_score": -11.171070098876953,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P2419-chunk-0000",
+          "document": "Product: Haldiram's Green Tea Bags Edition\nBrand: Haldiram's\nCategory: Grocery\nDescription: Haldiram's Green Tea Bags Edition designed for beverages, wellness. Features include caffeine, antioxidants, no added sugar.\nPrice: 888 INR\ncolor: \"green\"\ndietary: \"organic\"\nfeatures: [\"no added sugar\", \"antioxidants\"]\npackSize: \"250 g\"\nusage: [\"beverages\", \"wellness\"]",
+          "metadata": {
+            "source": "mongodb:products/P2419",
+            "source_type": "product",
+            "version": 1,
+            "category": "Grocery",
+            "content_hash": "f5b9c1054d958180d95165478c23083241e503de3de20cd7f45629bbcd4b0e3b",
+            "product_id": "P2419",
+            "attributes": "{\"color\": \"green\", \"dietary\": \"organic\", \"features\": [\"no added sugar\", \"antioxidants\"], \"packSize\": \"250 g\", \"usage\": [\"beverages\", \"wellness\"]}",
+            "brand": "Haldiram's",
+            "document_id": "product-P2419",
+            "chunk_index": 0
+          },
+          "distance": 0.8253714442253113,
+          "rank": 13,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.0136986301369863,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 13
+          },
+          "reranker_score": -11.27827262878418,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-07",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "returns-chunk-0000",
+        "product-P5464-chunk-0000",
+        "product-P9714-chunk-0000",
+        "product-P7834-chunk-0000",
+        "product-P8014-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "chunk_index": 0,
+            "document_id": "returns",
+            "file_extension": ".md",
+            "source_type": "policy",
+            "file_name": "returns.md",
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md"
+          },
+          "score": 17.764191536278393,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": -8.870874404907227,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P5464-chunk-0000",
+          "document": "Product: Apple Wireless Bluetooth Headphones Premium\nBrand: Apple\nCategory: Electronics\nDescription: Apple Wireless Bluetooth Headphones Premium designed for music, calls, travel. Features include wireless, noise cancellation, over-ear.\nPrice: 88643 INR\ncolor: \"beige\"\nconnectivity: \"USB-C\"\nfeatures: [\"noise cancellation\", \"wireless\"]\nusage: [\"music\", \"calls\", \"travel\"]\nwarrantyYears: 1",
+          "metadata": {
+            "chunk_index": 0,
+            "content_hash": "a64087f6def798e83a87ff395b26b01550562a948000b280d35f69f75b1d3d8a",
+            "category": "Electronics",
+            "document_id": "product-P5464",
+            "version": 1,
+            "source": "mongodb:products/P5464",
+            "attributes": "{\"color\": \"beige\", \"connectivity\": \"USB-C\", \"features\": [\"noise cancellation\", \"wireless\"], \"usage\": [\"music\", \"calls\", \"travel\"], \"warrantyYears\": 1}",
+            "product_id": "P5464",
+            "brand": "Apple",
+            "source_type": "product"
+          },
+          "distance": 0.7445297837257385,
+          "rank": 9,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014492753623188406,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 9
+          },
+          "reranker_score": -9.010435104370117,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P9714-chunk-0000",
+          "document": "Product: Samsung Wireless Bluetooth Headphones\nBrand: Samsung\nCategory: Electronics\nDescription: Samsung Wireless Bluetooth Headphones designed for music, calls, travel. Features include wireless, noise cancellation, over-ear.\nPrice: 97863 INR\ncolor: \"white\"\nconnectivity: \"Bluetooth\"\nfeatures: [\"noise cancellation\", \"wireless\"]\nusage: [\"music\", \"calls\", \"travel\"]\nwarrantyYears: 2",
+          "metadata": {
+            "chunk_index": 0,
+            "product_id": "P9714",
+            "version": 1,
+            "attributes": "{\"color\": \"white\", \"connectivity\": \"Bluetooth\", \"features\": [\"noise cancellation\", \"wireless\"], \"usage\": [\"music\", \"calls\", \"travel\"], \"warrantyYears\": 2}",
+            "document_id": "product-P9714",
+            "category": "Electronics",
+            "source_type": "product",
+            "content_hash": "83b91d6c42c2d7bcc06eac02bf6e94912b313ff4fdbe4c0197253f6062e7e084",
+            "source": "mongodb:products/P9714",
+            "brand": "Samsung"
+          },
+          "score": 5.602697074369191,
+          "rank": 8,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014705882352941176,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 8
+          },
+          "reranker_score": -9.246835708618164,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P7834-chunk-0000",
+          "document": "Product: Samsung Wireless Bluetooth Headphones Lite\nBrand: Samsung\nCategory: Electronics\nDescription: Samsung Wireless Bluetooth Headphones Lite designed for music, calls, travel. Features include wireless, noise cancellation, over-ear.\nPrice: 27042 INR\ncolor: \"grey\"\nconnectivity: \"Bluetooth\"\nfeatures: [\"noise cancellation\", \"wireless\"]\nusage: [\"music\", \"calls\", \"travel\"]\nwarrantyYears: 2",
+          "metadata": {
+            "chunk_index": 0,
+            "category": "Electronics",
+            "version": 1,
+            "document_id": "product-P7834",
+            "content_hash": "e0f13a648ecaa1cbdf444b6ebb8560c3fe73bd8bade8f8a8640c5278d9d8421d",
+            "product_id": "P7834",
+            "attributes": "{\"color\": \"grey\", \"connectivity\": \"Bluetooth\", \"features\": [\"noise cancellation\", \"wireless\"], \"usage\": [\"music\", \"calls\", \"travel\"], \"warrantyYears\": 2}",
+            "source_type": "product",
+            "brand": "Samsung",
+            "source": "mongodb:products/P7834"
+          },
+          "distance": 0.7387987971305847,
+          "rank": 4,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 4
+          },
+          "reranker_score": -9.264232635498047,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P8014-chunk-0000",
+          "document": "Product: Samsung Wireless Bluetooth Headphones Lite\nBrand: Samsung\nCategory: Electronics\nDescription: Samsung Wireless Bluetooth Headphones Lite designed for music, calls, travel. Features include wireless, noise cancellation, over-ear.\nPrice: 91259 INR\ncolor: \"pink\"\nconnectivity: \"Bluetooth\"\nfeatures: [\"noise cancellation\", \"over-ear\"]\nusage: [\"music\", \"calls\", \"travel\"]\nwarrantyYears: 2",
+          "metadata": {
+            "attributes": "{\"color\": \"pink\", \"connectivity\": \"Bluetooth\", \"features\": [\"noise cancellation\", \"over-ear\"], \"usage\": [\"music\", \"calls\", \"travel\"], \"warrantyYears\": 2}",
+            "chunk_index": 0,
+            "brand": "Samsung",
+            "product_id": "P8014",
+            "version": 1,
+            "content_hash": "80ff878444614a9ee272a02abff281d1d60581bd081964e2e1d1cf616585095b",
+            "document_id": "product-P8014",
+            "source": "mongodb:products/P8014",
+            "category": "Electronics",
+            "source_type": "product"
+          },
+          "distance": 0.7392174005508423,
+          "rank": 5,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015384615384615385,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 5
+          },
+          "reranker_score": -9.273231506347656,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    }
+  ],
+  "summary": {
+    "total_cases": 7,
+    "completed": 7,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

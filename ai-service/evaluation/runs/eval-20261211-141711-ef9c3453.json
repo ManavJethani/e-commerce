@@ -1,0 +1,213 @@
+{
+  "run_id": "eval-20261211-141711-ef9c3453",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-11T14:17:11.829148+00:00",
+  "category_filter": "order_lookup",
+  "judge_enabled": true,
+  "retrieval_only": false,
+  "requested_limit": 1,
+  "results": [
+    {
+      "case_id": "eval-order-01",
+      "category": "order_lookup",
+      "status": "completed",
+      "actual_answer": "The order SAMPLE-1795771477485-05 is CANCELLED.\n\nIf you’re awaiting a refund, approved refunds are issued to the original payment method, and processing times depend on your payment provider. \n\nWould you like me to check whether a refund has been issued for this order or help with the next steps (e.g., placing a new order)?",
+      "retrieved_documents": [
+        "faq-order-001-chunk-0000",
+        "shipping-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "returns-chunk-0000",
+        "product-P2133-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "source_type": "faq",
+            "file_extension": ".json",
+            "version": 1,
+            "file_name": "ecommerce_faq.json",
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "chunk_index": 0,
+            "category": "order_tracking",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "document_id": "faq-order-001"
+          },
+          "score": 26.274356070031757,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": -6.082870960235596,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "shipping-chunk-0000",
+          "document": "# Shipping Policy\n\n## Standard Shipping\n\nStandard shipping is available for eligible delivery addresses.\n\n## Delivery Estimates\n\nDelivery estimates depend on the destination, product availability and courier operations.\n\n## Tracking\n\nCustomers can use their order number to check the latest shipment status.\n\n## Delayed Shipments\n\nFor delayed shipments, customers should check their latest order status or contact customer support.",
+          "metadata": {
+            "source_type": "policy",
+            "file_extension": ".md",
+            "content_hash": "ff65cd90ee23a25077fbdc3000458be2dc3df09e2bcb053f610620d1760a87a7",
+            "file_name": "shipping.md",
+            "chunk_index": 0,
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/shipping.md",
+            "document_id": "shipping"
+          },
+          "score": 40.844561812551106,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": -9.020065307617188,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "version": 1,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "category": "refunds",
+            "chunk_index": 0,
+            "document_id": "faq-refund-001",
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "file_extension": ".json",
+            "file_name": "ecommerce_faq.json",
+            "source_type": "faq"
+          },
+          "score": 15.279771469955016,
+          "rank": 4,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 4
+          },
+          "reranker_score": -11.276578903198242,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "document_id": "returns",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md",
+            "version": 1,
+            "source_type": "policy",
+            "file_extension": ".md",
+            "chunk_index": 0,
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7",
+            "file_name": "returns.md"
+          },
+          "score": 18.15767352037504,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -11.293705940246582,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P2133-chunk-0000",
+          "document": "Product: Woodland Formal Lace-Up Shoes Premium\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Formal Lace-Up Shoes Premium designed for office, formal. Features include leather, formal, durable.\nPrice: 7229 INR\ncolor: \"white\"\nfeatures: [\"formal\", \"leather\"]\nmaterial: \"synthetic\"\nsize: \"6\"\nusage: [\"office\", \"formal\"]",
+          "metadata": {
+            "category": "Footwear",
+            "product_id": "P2133",
+            "version": 1,
+            "source": "mongodb:products/P2133",
+            "attributes": "{\"color\": \"white\", \"features\": [\"formal\", \"leather\"], \"material\": \"synthetic\", \"size\": \"6\", \"usage\": [\"office\", \"formal\"]}",
+            "chunk_index": 0,
+            "document_id": "product-P2133",
+            "source_type": "product",
+            "content_hash": "3b731894c29b697b8bc2d978c0b8f59e0a2accb52da43cbbe016000fb38b39d7",
+            "brand": "Woodland"
+          },
+          "distance": 0.7927373647689819,
+          "rank": 9,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014492753623188406,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 9
+          },
+          "reranker_score": -11.317331314086914,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [
+        {
+          "tool": "get_order",
+          "call_id": "call_9ArGtZq20GHEA6bRyLckZ6HF",
+          "arguments": {
+            "orderNumber": "SAMPLE-1795771477485-05"
+          },
+          "ok": true,
+          "data": {
+            "orderNumber": "SAMPLE-1795771477485-05",
+            "status": "CANCELLED"
+          }
+        }
+      ],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The core claim matches the reference: the order is CANCELLED.",
+          "evidence": "Tool result: get_order(SAMPLE-1795771477485-05) returned status CANCELLED; the answer states 'The order SAMPLE-1795771477485-05 is CANCELLED.'"
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "Accurately conveys the status; nothing contradicts the reference.",
+          "evidence": "Reference answer: 'The order SAMPLE-1795771477485-05 is CANCELLED.'; actual answer also states CANCELLED."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "All content relates to the order status and refunds context; extra refund details are still relevant to the order.",
+          "evidence": "Answer includes a refunds paragraph consistent with refunds policy; related to order status."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "Includes the status and adds refund-related guidance, making it more complete than just the status.",
+          "evidence": "Status line plus refund guidance and next-step offers."
+        },
+        "tool_accuracy": {
+          "score": 5,
+          "explanation": "Used the correct tool (get_order) with the correct argument; result matches the final answer.",
+          "evidence": "actual_tool_trace shows tool 'get_order' called with orderNumber 'SAMPLE-1795771477485-05' and result 'CANCELLED'."
+        },
+        "overall_weighted_score": 5.0
+      }
+    }
+  ],
+  "summary": {
+    "total_cases": 1,
+    "completed": 1,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

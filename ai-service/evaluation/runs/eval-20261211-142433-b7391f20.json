@@ -1,0 +1,208 @@
+{
+  "run_id": "eval-20261211-142433-b7391f20",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-11T14:24:33.991571+00:00",
+  "category_filter": "product_discovery",
+  "judge_enabled": true,
+  "retrieval_only": false,
+  "requested_limit": 1,
+  "results": [
+    {
+      "case_id": "eval-product-01",
+      "category": "product_discovery",
+      "status": "completed",
+      "actual_answer": "Here are the Nike running shoes available in the current catalog (from the retrieved items):\n\n- Nike Ultraboost Runner (navy) — size 12 — 9243 INR\n  - Features: responsive, breathable\n  - Material: mesh\n\n- Nike Ultraboost Runner (white) — size 10 — 2731 INR\n  - Features: breathable, responsive\n  - Material: mesh\n\n- Nike Ultraboost Runner 2.0 (grey) — size 9 — 14933 INR\n  - Features: breathable, cushioned\n  - Material: mesh\n\n- Nike Ultraboost Runner 2.0 (beige) — size 8 — 2985 INR\n  - Features: responsive, breathable\n  - Material: knit\n\n- Nike Ultraboost Runner (navy) — size 9 — 7988 INR\n  - Features: cushioned, responsive\n  - Material: knit\n\nWould you like me to filter these by a specific size, color, or price range, or check stock for a particular variant?",
+      "retrieved_documents": [
+        "product-P5841-chunk-0000",
+        "product-P3701-chunk-0000",
+        "product-P1391-chunk-0000",
+        "product-P8871-chunk-0000",
+        "product-P9541-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P5841-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 9243 INR\ncolor: \"navy\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "content_hash": "0b830a84c942a7653684c4de57c60681e763338adc1981f4f10355df2abecf59",
+            "source": "mongodb:products/P5841",
+            "product_id": "P5841",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}",
+            "source_type": "product",
+            "category": "Running Shoes",
+            "brand": "Nike",
+            "chunk_index": 0,
+            "document_id": "product-P5841",
+            "version": 1
+          },
+          "distance": 0.40716785192489624,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03125763125763126,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 5
+          },
+          "reranker_score": 6.799912452697754,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P3701-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2731 INR\ncolor: \"white\"\nfeatures: [\"breathable\", \"responsive\"]\nmaterial: \"mesh\"\nsize: \"10\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "content_hash": "3e6f73ff1118472304529413f32f4f73214acf288ff40ee0152bb3aea47af03c",
+            "attributes": "{\"color\": \"white\", \"features\": [\"breathable\", \"responsive\"], \"material\": \"mesh\", \"size\": \"10\", \"usage\": [\"running\", \"training\"]}",
+            "source_type": "product",
+            "version": 1,
+            "product_id": "P3701",
+            "category": "Running Shoes",
+            "brand": "Nike",
+            "source": "mongodb:products/P3701",
+            "document_id": "product-P3701",
+            "chunk_index": 0
+          },
+          "distance": 0.4152894616127014,
+          "rank": 12,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.029513888888888888,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 12,
+            "bm25": 4
+          },
+          "reranker_score": 6.762838363647461,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P1391-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner 2.0\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner 2.0 designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 14933 INR\ncolor: \"grey\"\nfeatures: [\"breathable\", \"cushioned\"]\nmaterial: \"mesh\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "product_id": "P1391",
+            "chunk_index": 0,
+            "category": "Running Shoes",
+            "source": "mongodb:products/P1391",
+            "document_id": "product-P1391",
+            "version": 1,
+            "content_hash": "dc2b50d3b876aaebce95a4192a1beb13adf9790bd8a7c673a1342a07c7b1c297",
+            "brand": "Nike",
+            "source_type": "product",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"breathable\", \"cushioned\"], \"material\": \"mesh\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}"
+          },
+          "distance": 0.4111047387123108,
+          "rank": 7,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 7
+          },
+          "reranker_score": 6.762513160705566,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P8871-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner 2.0\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner 2.0 designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2985 INR\ncolor: \"beige\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"knit\"\nsize: \"8\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source": "mongodb:products/P8871",
+            "brand": "Nike",
+            "source_type": "product",
+            "chunk_index": 0,
+            "document_id": "product-P8871",
+            "attributes": "{\"color\": \"beige\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"knit\", \"size\": \"8\", \"usage\": [\"running\", \"training\"]}",
+            "version": 1,
+            "content_hash": "8409d0cb0458d18056825ca27cbf7b0a04446879ec210142817d3378ee856b50",
+            "product_id": "P8871",
+            "category": "Running Shoes"
+          },
+          "distance": 0.4145853519439697,
+          "rank": 10,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014285714285714285,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 10
+          },
+          "reranker_score": 6.753791809082031,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P9541-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 7988 INR\ncolor: \"navy\"\nfeatures: [\"cushioned\", \"responsive\"]\nmaterial: \"knit\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source": "mongodb:products/P9541",
+            "product_id": "P9541",
+            "content_hash": "c3a1ef409973a25a3d166f2bc0ec53137ca3380ab77f918a647d6e01739e310c",
+            "version": 1,
+            "document_id": "product-P9541",
+            "brand": "Nike",
+            "chunk_index": 0,
+            "category": "Running Shoes",
+            "source_type": "product",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"cushioned\", \"responsive\"], \"material\": \"knit\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}"
+          },
+          "distance": 0.4191961884498596,
+          "rank": 16,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.028083267871170464,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 16,
+            "bm25": 7
+          },
+          "reranker_score": 6.752762794494629,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "Lists Nike running shoes exactly as shown in the retrieved catalog, with correct colors, sizes, and prices for all five variants.",
+          "evidence": "Retrieved evidence items: P5841 navy 12 9243 INR; P3701 white 10 2731 INR; P1391 grey 9 14933 INR; P8871 beige 8 2985 INR; P9541 navy 9 7988 INR."
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "Faithfully reflects the retrieved data without adding or omitting items; each entry matches the product id, color, size, and price from the evidence.",
+          "evidence": "Retrieved evidence items: P5841 navy 12 9243 INR; P3701 white 10 2731 INR; P1391 grey 9 14933 INR; P8871 beige 8 2985 INR; P9541 navy 9 7988 INR."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "Directly answers the query by listing Nike running shoes available in the catalog.",
+          "evidence": "Retrieved evidence items: P5841 navy 12 9243 INR; P3701 white 10 2731 INR; P1391 grey 9 14933 INR; P8871 beige 8 2985 INR; P9541 navy 9 7988 INR."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "Includes all five variants present in the retrieved evidence and offers to filter further, which is helpful for narrowing down choices.",
+          "evidence": "Retrieved evidence items: P5841 navy 12 9243 INR; P3701 white 10 2731 INR; P1391 grey 9 14933 INR; P8871 beige 8 2985 INR; P9541 navy 9 7988 INR."
+        },
+        "tool_accuracy": null,
+        "overall_weighted_score": 5.0
+      }
+    }
+  ],
+  "summary": {
+    "total_cases": 1,
+    "completed": 1,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

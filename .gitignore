@@ -1,3 +1,9 @@
 node_modules/
 .env
 client/dist/
+chroma-data/
+ai-service/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+ai-service/data/chroma/

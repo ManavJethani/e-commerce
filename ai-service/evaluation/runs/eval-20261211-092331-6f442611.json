@@ -1,0 +1,105 @@
+{
+  "run_id": "eval-20261211-092331-6f442611",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-11T09:23:31.715255+00:00",
+  "category_filter": "product_discovery",
+  "judge_enabled": false,
+  "retrieval_only": false,
+  "requested_limit": 10,
+  "results": [
+    {
+      "case_id": "eval-product-01",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-02",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-03",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-04",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-05",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-06",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-07",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-product-08",
+      "category": "product_discovery",
+      "status": "failed",
+      "error": "NameError",
+      "actual_answer": "",
+      "retrieved_documents": [],
+      "retrieved_evidence": [],
+      "tool_trace": [],
+      "judge": null
+    }
+  ],
+  "summary": {
+    "total_cases": 8,
+    "completed": 0,
+    "failed": 8,
+    "success_rate": 0.0
+  }
+}

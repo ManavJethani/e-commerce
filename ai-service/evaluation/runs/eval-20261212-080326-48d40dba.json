@@ -1,0 +1,582 @@
+{
+  "run_id": "eval-20261212-080326-48d40dba",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-12T08:03:26.298428+00:00",
+  "category_filter": "product_discovery",
+  "judge_enabled": true,
+  "retrieval_only": false,
+  "requested_limit": 3,
+  "results": [
+    {
+      "case_id": "eval-product-01",
+      "category": "product_discovery",
+      "status": "completed",
+      "actual_answer": "The retrieved listings show these Nike running shoes:\n\n| Shoe | Color | Size | Price |\n|---|---|---:|---:|\n| Nike Ultraboost Runner | Navy | 12 | ₹9,243 |\n| Nike Ultraboost Runner | White | 10 | ₹2,731 |\n| Nike Ultraboost Runner | Navy | 9 | ₹7,988 |\n| Nike Ultraboost Runner 2.0 | Grey | 9 | ₹14,933 |\n| Nike Ultraboost Runner 2.0 | Beige | 8 | ₹2,985 |\n\nThey’re described as suitable for running and training. The retrieved information doesn’t confirm current stock availability.",
+      "retrieved_documents": [
+        "product-P5841-chunk-0000",
+        "product-P3701-chunk-0000",
+        "product-P1391-chunk-0000",
+        "product-P8871-chunk-0000",
+        "product-P9541-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P5841-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 9243 INR\ncolor: \"navy\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source": "mongodb:products/P5841",
+            "category": "Running Shoes",
+            "source_type": "product",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}",
+            "brand": "Nike",
+            "version": 1,
+            "document_id": "product-P5841",
+            "product_id": "P5841",
+            "chunk_index": 0,
+            "content_hash": "0b830a84c942a7653684c4de57c60681e763338adc1981f4f10355df2abecf59"
+          },
+          "distance": 0.4072306156158447,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03125763125763126,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 5
+          },
+          "reranker_score": 6.799912452697754,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P3701-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2731 INR\ncolor: \"white\"\nfeatures: [\"breathable\", \"responsive\"]\nmaterial: \"mesh\"\nsize: \"10\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source_type": "product",
+            "document_id": "product-P3701",
+            "version": 1,
+            "content_hash": "3e6f73ff1118472304529413f32f4f73214acf288ff40ee0152bb3aea47af03c",
+            "product_id": "P3701",
+            "source": "mongodb:products/P3701",
+            "chunk_index": 0,
+            "brand": "Nike",
+            "category": "Running Shoes",
+            "attributes": "{\"color\": \"white\", \"features\": [\"breathable\", \"responsive\"], \"material\": \"mesh\", \"size\": \"10\", \"usage\": [\"running\", \"training\"]}"
+          },
+          "distance": 0.41535723209381104,
+          "rank": 12,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.029513888888888888,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 12,
+            "bm25": 4
+          },
+          "reranker_score": 6.762838363647461,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P1391-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner 2.0\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner 2.0 designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 14933 INR\ncolor: \"grey\"\nfeatures: [\"breathable\", \"cushioned\"]\nmaterial: \"mesh\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"grey\", \"features\": [\"breathable\", \"cushioned\"], \"material\": \"mesh\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}",
+            "product_id": "P1391",
+            "content_hash": "dc2b50d3b876aaebce95a4192a1beb13adf9790bd8a7c673a1342a07c7b1c297",
+            "chunk_index": 0,
+            "version": 1,
+            "category": "Running Shoes",
+            "source": "mongodb:products/P1391",
+            "source_type": "product",
+            "brand": "Nike",
+            "document_id": "product-P1391"
+          },
+          "distance": 0.4111573100090027,
+          "rank": 7,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 7
+          },
+          "reranker_score": 6.762513160705566,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P8871-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner 2.0\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner 2.0 designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2985 INR\ncolor: \"beige\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"knit\"\nsize: \"8\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "product_id": "P8871",
+            "category": "Running Shoes",
+            "version": 1,
+            "source_type": "product",
+            "document_id": "product-P8871",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"beige\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"knit\", \"size\": \"8\", \"usage\": [\"running\", \"training\"]}",
+            "source": "mongodb:products/P8871",
+            "brand": "Nike",
+            "content_hash": "8409d0cb0458d18056825ca27cbf7b0a04446879ec210142817d3378ee856b50"
+          },
+          "distance": 0.4146367311477661,
+          "rank": 10,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014285714285714285,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 10
+          },
+          "reranker_score": 6.753791809082031,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P9541-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 7988 INR\ncolor: \"navy\"\nfeatures: [\"cushioned\", \"responsive\"]\nmaterial: \"knit\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "content_hash": "c3a1ef409973a25a3d166f2bc0ec53137ca3380ab77f918a647d6e01739e310c",
+            "category": "Running Shoes",
+            "document_id": "product-P9541",
+            "version": 1,
+            "attributes": "{\"color\": \"navy\", \"features\": [\"cushioned\", \"responsive\"], \"material\": \"knit\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}",
+            "source_type": "product",
+            "source": "mongodb:products/P9541",
+            "product_id": "P9541",
+            "brand": "Nike",
+            "chunk_index": 0
+          },
+          "distance": 0.41926753520965576,
+          "rank": 16,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.028083267871170464,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 16,
+            "bm25": 7
+          },
+          "reranker_score": 6.752762794494629,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The listed shoes, colors, sizes, prices, and running/training use are supported by the retrieved catalog evidence. The stock-availability caveat avoids claiming inventory status that the evidence does not establish.",
+          "evidence": "The five rows match products P5841, P3701, P9541, P1391, and P8871, including their recorded attributes and prices."
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "The answer stays within the retrieved evidence and does not imply confirmed current stock.",
+          "evidence": "It says “The retrieved listings show” and explicitly notes that current stock availability is not confirmed."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "It directly answers which Nike running shoes are shown in the catalog, with useful details for distinguishing the listings.",
+          "evidence": "The response lists Nike running shoe models and their colors, sizes, and prices."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "It includes all five Nike running-shoe listings in the provided evidence and addresses the ambiguity in “available” by clarifying stock status.",
+          "evidence": "All five retrieved Nike Running Shoes records appear in the table."
+        },
+        "tool_accuracy": null,
+        "overall_weighted_score": 5.0
+      }
+    },
+    {
+      "case_id": "eval-product-02",
+      "category": "product_discovery",
+      "status": "completed",
+      "actual_answer": "Here are the Adidas running shoes in the available listings. They’re all described as suitable for running and training:\n\n- **Ultraboost Runner Classic** — grey, size 10, mesh, cushioned and breathable; **₹2,376**\n- **Ultraboost Runner Classic** — red, size 11, leather, responsive and breathable; **₹2,600**\n- **Ultraboost Runner Lite** — white, size 9, mesh, responsive and breathable; **₹3,906**\n- **Ultraboost Runner** — green, size 10, leather, responsive and breathable; **₹9,440**\n- **Ultraboost Runner Lite** — red, size 6, leather, cushioned and breathable; **₹15,281**\n\nFor a lower-priced option, the grey Classic is the least expensive listed. Availability beyond these listed sizes and details isn’t shown.",
+      "retrieved_documents": [
+        "product-P8881-chunk-0000",
+        "product-P10601-chunk-0000",
+        "product-P9561-chunk-0000",
+        "product-P1801-chunk-0000",
+        "product-P6911-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P8881-chunk-0000",
+          "document": "Product: Adidas Ultraboost Runner Classic\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Ultraboost Runner Classic designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2600 INR\ncolor: \"red\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"11\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"red\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"leather\", \"size\": \"11\", \"usage\": [\"running\", \"training\"]}",
+            "version": 1,
+            "document_id": "product-P8881",
+            "content_hash": "9b896783e41d19386d9e5d6e241d2f176a74dbb7330da8df65892eba77638d22",
+            "brand": "Adidas",
+            "source": "mongodb:products/P8881",
+            "chunk_index": 0,
+            "product_id": "P8881",
+            "source_type": "product",
+            "category": "Running Shoes"
+          },
+          "distance": 0.4421612620353699,
+          "rank": 6,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015151515151515152,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 6
+          },
+          "reranker_score": 5.622485637664795,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P10601-chunk-0000",
+          "document": "Product: Adidas Ultraboost Runner Classic\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Ultraboost Runner Classic designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2376 INR\ncolor: \"grey\"\nfeatures: [\"cushioned\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"10\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source_type": "product",
+            "product_id": "P10601",
+            "document_id": "product-P10601",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"cushioned\", \"breathable\"], \"material\": \"mesh\", \"size\": \"10\", \"usage\": [\"running\", \"training\"]}",
+            "version": 1,
+            "brand": "Adidas",
+            "chunk_index": 0,
+            "source": "mongodb:products/P10601",
+            "category": "Running Shoes",
+            "content_hash": "cd47068b42bf30a380628de934945d7b9f3b2174d253f13f507c863081b70c5f"
+          },
+          "distance": 0.4383711814880371,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 3
+          },
+          "reranker_score": 5.622258186340332,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P9561-chunk-0000",
+          "document": "Product: Adidas Ultraboost Runner Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Ultraboost Runner Lite designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 3906 INR\ncolor: \"white\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"9\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "category": "Running Shoes",
+            "source_type": "product",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"white\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"mesh\", \"size\": \"9\", \"usage\": [\"running\", \"training\"]}",
+            "product_id": "P9561",
+            "version": 1,
+            "document_id": "product-P9561",
+            "source": "mongodb:products/P9561",
+            "content_hash": "efb9d28bc9bb9baf35850bd7af164c8bc9336b430c0b0f34dc82e286004dd8b3",
+            "brand": "Adidas"
+          },
+          "distance": 0.4370732307434082,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 2
+          },
+          "reranker_score": 5.380535125732422,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P1801-chunk-0000",
+          "document": "Product: Adidas Ultraboost Runner Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Ultraboost Runner Lite designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 15281 INR\ncolor: \"red\"\nfeatures: [\"cushioned\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"6\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "brand": "Adidas",
+            "attributes": "{\"color\": \"red\", \"features\": [\"cushioned\", \"breathable\"], \"material\": \"leather\", \"size\": \"6\", \"usage\": [\"running\", \"training\"]}",
+            "document_id": "product-P1801",
+            "source_type": "product",
+            "product_id": "P1801",
+            "category": "Running Shoes",
+            "version": 1,
+            "content_hash": "0c635db77fc2fdd56fd5dcdda1ca5ad95860e766a213b1dad8eba2e1d536306b",
+            "source": "mongodb:products/P1801",
+            "chunk_index": 0
+          },
+          "distance": 0.44232404232025146,
+          "rank": 7,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 7
+          },
+          "reranker_score": 5.362051010131836,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P6911-chunk-0000",
+          "document": "Product: Adidas Ultraboost Runner\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 9440 INR\ncolor: \"green\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"10\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "document_id": "product-P6911",
+            "version": 1,
+            "source_type": "product",
+            "content_hash": "7596973eb31977c83d9db4f2928f4c298ca199a83efade8201a76962618f5fdc",
+            "brand": "Adidas",
+            "source": "mongodb:products/P6911",
+            "attributes": "{\"color\": \"green\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"leather\", \"size\": \"10\", \"usage\": [\"running\", \"training\"]}",
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "product_id": "P6911"
+          },
+          "score": 10.876096595269214,
+          "rank": 5,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015384615384615385,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 5
+          },
+          "reranker_score": 5.340003967285156,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The product names, Adidas brand, running-shoe category, prices, colors, sizes, materials, and features match the retrieved catalog evidence. The grey Classic is correctly identified as the lowest-priced listed option.",
+          "evidence": "The retrieved records support all five listed products and their details; their prices are ₹2,376, ₹2,600, ₹3,906, ₹9,440, and ₹15,281."
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "The answer limits its recommendations to products in the retrieved evidence and appropriately qualifies availability as limited to the listed details.",
+          "evidence": "Each recommendation corresponds to one of the five retrieved Adidas Running Shoes records, and the answer notes that availability beyond the listed sizes and details is not shown."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "It directly answers the request for Adidas running shoe recommendations with a clear set of options.",
+          "evidence": "The response lists Adidas running shoes and includes useful differentiators such as price, color, size, material, and features."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "The answer provides multiple recommendations with relevant product details and identifies a lower-priced option without implying unsupported broader availability.",
+          "evidence": "All five retrieved items are covered, and the response calls out the least expensive listed product."
+        },
+        "tool_accuracy": null,
+        "overall_weighted_score": 5.0
+      }
+    },
+    {
+      "case_id": "eval-product-03",
+      "category": "product_discovery",
+      "status": "completed",
+      "actual_answer": "Under ₹5,000:\n\n- **Under Armour Ultraboost Runner Premium** — **₹2,484** (brown, size 12)",
+      "retrieved_documents": [
+        "product-P2441-chunk-0000",
+        "product-P3371-chunk-0000",
+        "product-P2051-chunk-0000",
+        "product-P1821-chunk-0000",
+        "product-P10041-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P2441-chunk-0000",
+          "document": "Product: Under Armour Ultraboost Runner Premium\nBrand: Under Armour\nCategory: Running Shoes\nDescription: Under Armour Ultraboost Runner Premium designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 5825 INR\ncolor: \"red\"\nfeatures: [\"breathable\", \"responsive\"]\nmaterial: \"knit\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source_type": "product",
+            "brand": "Under Armour",
+            "product_id": "P2441",
+            "version": 1,
+            "document_id": "product-P2441",
+            "category": "Running Shoes",
+            "source": "mongodb:products/P2441",
+            "content_hash": "9b0ba8a000a6db7d3c86cacf69602100aa3090292252183b42fa7889c65bfda1",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"red\", \"features\": [\"breathable\", \"responsive\"], \"material\": \"knit\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}"
+          },
+          "score": 7.613063735757603,
+          "rank": 8,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014705882352941176,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 8
+          },
+          "reranker_score": -9.183881759643555,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P3371-chunk-0000",
+          "document": "Product: Under Armour Fresh Foam Runner\nBrand: Under Armour\nCategory: Running Shoes\nDescription: Under Armour Fresh Foam Runner designed for running, walking. Features include soft, lightweight, supportive.\nPrice: 10933 INR\ncolor: \"blue\"\nfeatures: [\"soft\", \"supportive\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"running\", \"walking\"]",
+          "metadata": {
+            "source": "mongodb:products/P3371",
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "product_id": "P3371",
+            "source_type": "product",
+            "brand": "Under Armour",
+            "version": 1,
+            "content_hash": "0984e4b136aa346b98c63db2032c60abda24e6773cd260f931e7c4d7bee8c558",
+            "document_id": "product-P3371",
+            "attributes": "{\"color\": \"blue\", \"features\": [\"soft\", \"supportive\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"running\", \"walking\"]}"
+          },
+          "score": 7.613063735757603,
+          "rank": 9,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014492753623188406,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 9
+          },
+          "reranker_score": -9.56902027130127,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P2051-chunk-0000",
+          "document": "Product: Under Armour Air Zoom Pegasus\nBrand: Under Armour\nCategory: Running Shoes\nDescription: Under Armour Air Zoom Pegasus designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 17991 INR\ncolor: \"grey\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"knit\"\nsize: \"11\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "source_type": "product",
+            "chunk_index": 0,
+            "category": "Running Shoes",
+            "product_id": "P2051",
+            "source": "mongodb:products/P2051",
+            "content_hash": "2023239be67842fdece5ad6fac4f0d1a399a95926a2b8c48d7a312409e35c379",
+            "brand": "Under Armour",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"knit\", \"size\": \"11\", \"usage\": [\"running\", \"jogging\"]}",
+            "document_id": "product-P2051",
+            "version": 1
+          },
+          "score": 7.613063735757603,
+          "rank": 7,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 7
+          },
+          "reranker_score": -9.586673736572266,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P1821-chunk-0000",
+          "document": "Product: Under Armour Ultraboost Runner Premium\nBrand: Under Armour\nCategory: Running Shoes\nDescription: Under Armour Ultraboost Runner Premium designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 2484 INR\ncolor: \"brown\"\nfeatures: [\"responsive\", \"cushioned\"]\nmaterial: \"synthetic\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "version": 1,
+            "product_id": "P1821",
+            "content_hash": "a5956d3cd327f3905570d7d80939959bb6f20e90c15e7e2db333b3822926164b",
+            "brand": "Under Armour",
+            "source_type": "product",
+            "document_id": "product-P1821",
+            "source": "mongodb:products/P1821",
+            "attributes": "{\"color\": \"brown\", \"features\": [\"responsive\", \"cushioned\"], \"material\": \"synthetic\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}",
+            "chunk_index": 0,
+            "category": "Running Shoes"
+          },
+          "score": 7.613063735757603,
+          "rank": 5,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015384615384615385,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 5
+          },
+          "reranker_score": -9.63818359375,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P10041-chunk-0000",
+          "document": "Product: Under Armour Ultraboost Runner\nBrand: Under Armour\nCategory: Running Shoes\nDescription: Under Armour Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 10639 INR\ncolor: \"brown\"\nfeatures: [\"responsive\", \"cushioned\"]\nmaterial: \"knit\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"brown\", \"features\": [\"responsive\", \"cushioned\"], \"material\": \"knit\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}",
+            "version": 1,
+            "chunk_index": 0,
+            "product_id": "P10041",
+            "source_type": "product",
+            "source": "mongodb:products/P10041",
+            "document_id": "product-P10041",
+            "category": "Running Shoes",
+            "content_hash": "3660ce41fd4a264d8997e80407c0ab6d18dcb29447301cb083e58399e9392174",
+            "brand": "Under Armour"
+          },
+          "score": 7.700836656092968,
+          "rank": 4,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 4
+          },
+          "reranker_score": -9.68116283416748,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": {
+        "correctness": {
+          "score": 5,
+          "explanation": "The recommended product and its listed price match a catalog item priced below ₹5,000.",
+          "evidence": "Product P1821 is listed as Under Armour Ultraboost Runner Premium at ₹2,484, brown, size 12."
+        },
+        "faithfulness": {
+          "score": 5,
+          "explanation": "The answer follows the request and does not claim unsupported product details.",
+          "evidence": "The product name, price, color, and size in the answer match the P1821 catalog record."
+        },
+        "relevance": {
+          "score": 5,
+          "explanation": "The response directly shows a product under the requested price limit.",
+          "evidence": "It presents an item at ₹2,484, which is below ₹5,000."
+        },
+        "completeness": {
+          "score": 5,
+          "explanation": "It provides the product and price, covering the required facts. The retrieved evidence contains one qualifying product.",
+          "evidence": "The answer names the item and states ₹2,484; the evidence shows the other retrieved items are priced above ₹5,000."
+        },
+        "tool_accuracy": {
+          "score": 5,
+          "explanation": "No tool was expected, and no tool call was made.",
+          "evidence": "Expected tool is none; actual tool trace is empty."
+        },
+        "overall_weighted_score": 5.0
+      }
+    }
+  ],
+  "summary": {
+    "total_cases": 3,
+    "completed": 3,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

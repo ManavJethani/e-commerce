@@ -1,0 +1,334 @@
+{
+  "run_id": "eval-20261211-091419-14085380",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-11T09:14:19.947680+00:00",
+  "category_filter": "policies_faq",
+  "judge_enabled": false,
+  "retrieval_only": true,
+  "requested_limit": 2,
+  "results": [
+    {
+      "case_id": "eval-policy-01",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "returns-chunk-0000",
+        "faq-refund-001-chunk-0000",
+        "product-P5423-chunk-0000",
+        "product-P3803-chunk-0000",
+        "product-P5103-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "chunk_index": 0,
+            "file_name": "returns.md",
+            "document_id": "returns",
+            "source_type": "policy",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md",
+            "file_extension": ".md",
+            "version": 1,
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7"
+          },
+          "score": 32.254646261181534,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": 2.6140735149383545,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "category": "refunds",
+            "document_id": "faq-refund-001",
+            "file_name": "ecommerce_faq.json",
+            "file_extension": ".json",
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "source_type": "faq",
+            "chunk_index": 0,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "version": 1
+          },
+          "score": 15.279771469955016,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -8.70205307006836,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P5423-chunk-0000",
+          "document": "Product: Woodland Running Slides\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Running Slides designed for casual, recovery. Features include soft, lightweight, slip-on.\nPrice: 3201 INR\ncolor: \"green\"\nfeatures: [\"slip-on\", \"lightweight\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"casual\", \"recovery\"]",
+          "metadata": {
+            "document_id": "product-P5423",
+            "content_hash": "a124267d9ef345ddb945080c94aadd0e0e3c8675052f38e67a99ca71084650d5",
+            "product_id": "P5423",
+            "source": "mongodb:products/P5423",
+            "brand": "Woodland",
+            "chunk_index": 0,
+            "category": "Footwear",
+            "version": 1,
+            "source_type": "product",
+            "attributes": "{\"color\": \"green\", \"features\": [\"slip-on\", \"lightweight\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"casual\", \"recovery\"]}"
+          },
+          "distance": 0.7701185941696167,
+          "rank": 4,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 4
+          },
+          "reranker_score": -11.140737533569336,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P3803-chunk-0000",
+          "document": "Product: Woodland Running Slides Edition\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Running Slides Edition designed for casual, recovery. Features include soft, lightweight, slip-on.\nPrice: 6264 INR\ncolor: \"navy\"\nfeatures: [\"lightweight\", \"soft\"]\nmaterial: \"leather\"\nsize: \"12\"\nusage: [\"casual\", \"recovery\"]",
+          "metadata": {
+            "brand": "Woodland",
+            "version": 1,
+            "chunk_index": 0,
+            "document_id": "product-P3803",
+            "source_type": "product",
+            "product_id": "P3803",
+            "source": "mongodb:products/P3803",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"lightweight\", \"soft\"], \"material\": \"leather\", \"size\": \"12\", \"usage\": [\"casual\", \"recovery\"]}",
+            "content_hash": "cca910b5d1923910500fb62263f08ccff51bab4f8f6abb5e78eb19edb5754ecc",
+            "category": "Footwear"
+          },
+          "distance": 0.7775769233703613,
+          "rank": 11,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014084507042253521,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 11
+          },
+          "reranker_score": -11.190630912780762,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P5103-chunk-0000",
+          "document": "Product: Woodland Running Slides 2.0\nBrand: Woodland\nCategory: Footwear\nDescription: Woodland Running Slides 2.0 designed for casual, recovery. Features include soft, lightweight, slip-on.\nPrice: 5842 INR\ncolor: \"grey\"\nfeatures: [\"lightweight\", \"soft\"]\nmaterial: \"mesh\"\nsize: \"9\"\nusage: [\"casual\", \"recovery\"]",
+          "metadata": {
+            "chunk_index": 0,
+            "brand": "Woodland",
+            "version": 1,
+            "source": "mongodb:products/P5103",
+            "product_id": "P5103",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"lightweight\", \"soft\"], \"material\": \"mesh\", \"size\": \"9\", \"usage\": [\"casual\", \"recovery\"]}",
+            "source_type": "product",
+            "document_id": "product-P5103",
+            "content_hash": "9f9b285724b49138ea758fe24d83b34f9825ee872b90994c614367313b59b069",
+            "category": "Footwear"
+          },
+          "distance": 0.7672543525695801,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": -11.198335647583008,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-policy-02",
+      "category": "policies_faq",
+      "status": "completed",
+      "actual_answer": "",
+      "retrieved_documents": [
+        "faq-refund-001-chunk-0000",
+        "returns-chunk-0000",
+        "faq-order-001-chunk-0000",
+        "product-P9492-chunk-0000",
+        "product-P9102-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "faq-refund-001-chunk-0000",
+          "document": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+          "metadata": {
+            "category": "refunds",
+            "document_id": "faq-refund-001",
+            "file_name": "ecommerce_faq.json",
+            "file_extension": ".json",
+            "content_hash": "0a07551e0a8c39d6ce3b9a53008c9ab4b1037fcf45d982f9ed19d9b5b20041cd",
+            "source_type": "faq",
+            "chunk_index": 0,
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "version": 1
+          },
+          "score": 61.17927463428869,
+          "rank": 1,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 1
+          },
+          "reranker_score": 9.807997703552246,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "returns-chunk-0000",
+          "document": "# Product Return Policy\n\n## General Return Window\n\nCustomers can request a return within 10 days of receiving an eligible product.\n\n## Electronics\n\nElectronics products must be returned with their original packaging and accessories.\nProducts showing physical damage caused by the customer may not qualify for a return.\n\n## Clothing\n\nClothing products must be unused and retain their original tags.\n\n## Refund Processing\n\nApproved refunds are processed to the original payment method. Processing times depend on the payment provider.",
+          "metadata": {
+            "chunk_index": 0,
+            "file_name": "returns.md",
+            "document_id": "returns",
+            "source_type": "policy",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/policies/returns.md",
+            "file_extension": ".md",
+            "version": 1,
+            "content_hash": "4a411a3704fa61eb3d2448b82bdc4a018cfd00fdb52cdb5b8106698a5f8b07a7"
+          },
+          "score": 25.550941323342354,
+          "rank": 2,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 2
+          },
+          "reranker_score": 5.614914417266846,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "faq-order-001-chunk-0000",
+          "document": "How can I track my order? Customers can check their latest shipment status using their order number.",
+          "metadata": {
+            "content_hash": "4471b1a4a4786ced8fdc98ac8e0d935793ae22a722b42a9ecebb7461c5dfaf6d",
+            "document_id": "faq-order-001",
+            "source_type": "faq",
+            "category": "order_tracking",
+            "file_extension": ".json",
+            "source": "/Users/manavjethani/mcp-practice/ai-service/datasets/faqs/ecommerce_faq.json",
+            "version": 1,
+            "file_name": "ecommerce_faq.json",
+            "chunk_index": 0
+          },
+          "score": 11.488802201088152,
+          "rank": 3,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015873015873015872,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 3
+          },
+          "reranker_score": -11.136944770812988,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P9492-chunk-0000",
+          "document": "Product: H&M Relaxed Fit Resort Shirt Premium\nBrand: H&M\nCategory: Clothing\nDescription: H&M Relaxed Fit Resort Shirt Premium designed for casual, vacation. Features include relaxed fit, breathable, short sleeve.\nPrice: 1063 INR\ncolor: \"black\"\nfeatures: [\"relaxed fit\", \"breathable\"]\nfit: \"relaxed fit\"\nmaterial: \"polyester\"\nsize: \"S\"\nusage: [\"casual\", \"vacation\"]",
+          "metadata": {
+            "brand": "H&M",
+            "document_id": "product-P9492",
+            "category": "Clothing",
+            "product_id": "P9492",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"black\", \"features\": [\"relaxed fit\", \"breathable\"], \"fit\": \"relaxed fit\", \"material\": \"polyester\", \"size\": \"S\", \"usage\": [\"casual\", \"vacation\"]}",
+            "content_hash": "eef2ec9f1ba6a976e4ce703566715ef3558972ee1155c93bc21a54e6fe9ea5fd",
+            "source": "mongodb:products/P9492",
+            "source_type": "product",
+            "version": 1
+          },
+          "distance": 0.8500968217849731,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": -11.277299880981445,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P9102-chunk-0000",
+          "document": "Product: H&M Relaxed Fit Resort Shirt Premium\nBrand: H&M\nCategory: Clothing\nDescription: H&M Relaxed Fit Resort Shirt Premium designed for casual, vacation. Features include relaxed fit, breathable, short sleeve.\nPrice: 1190 INR\ncolor: \"green\"\nfeatures: [\"short sleeve\", \"relaxed fit\"]\nfit: \"regular fit\"\nmaterial: \"linen\"\nsize: \"L\"\nusage: [\"casual\", \"vacation\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"green\", \"features\": [\"short sleeve\", \"relaxed fit\"], \"fit\": \"regular fit\", \"material\": \"linen\", \"size\": \"L\", \"usage\": [\"casual\", \"vacation\"]}",
+            "document_id": "product-P9102",
+            "source_type": "product",
+            "content_hash": "0ab763fa7145909842108927331beec2ec8a1216290d9450a5576431b1688d21",
+            "source": "mongodb:products/P9102",
+            "category": "Clothing",
+            "product_id": "P9102",
+            "brand": "H&M",
+            "version": 1,
+            "chunk_index": 0
+          },
+          "distance": 0.8566456437110901,
+          "rank": 17,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.012987012987012988,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 17
+          },
+          "reranker_score": -11.278524398803711,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    }
+  ],
+  "summary": {
+    "total_cases": 2,
+    "completed": 2,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

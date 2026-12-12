@@ -1,0 +1,847 @@
+{
+  "run_id": "eval-20261211-094157-14a40bea",
+  "dataset_id": "ecommerce_golden_v1",
+  "created_at": "2026-12-11T09:41:57.229042+00:00",
+  "category_filter": "product_facts",
+  "judge_enabled": false,
+  "retrieval_only": false,
+  "requested_limit": 10,
+  "results": [
+    {
+      "case_id": "eval-fact-01",
+      "category": "product_facts",
+      "status": "completed",
+      "actual_answer": "Nike.",
+      "retrieved_documents": [
+        "product-P1001-chunk-0000",
+        "product-P1061-chunk-0000",
+        "product-P9021-chunk-0000",
+        "product-P6921-chunk-0000",
+        "product-P8201-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P1001-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 5457 INR\ncolor: \"grey\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"11\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"grey\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"mesh\", \"size\": \"11\", \"usage\": [\"running\", \"jogging\"]}",
+            "source": "mongodb:products/P1001",
+            "version": 1,
+            "category": "Running Shoes",
+            "content_hash": "9817e9022c658481209476d556f6b32817851833c47c5725edffd661c358001c",
+            "brand": "Nike",
+            "chunk_index": 0,
+            "product_id": "P1001",
+            "source_type": "product",
+            "document_id": "product-P1001"
+          },
+          "distance": 0.25384312868118286,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03278688524590164,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 1,
+            "bm25": 1
+          },
+          "reranker_score": 9.38082504272461,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P1061-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 15549 INR\ncolor: \"navy\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"7\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"navy\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"leather\", \"size\": \"7\", \"usage\": [\"running\", \"jogging\"]}",
+            "source": "mongodb:products/P1061",
+            "version": 1,
+            "source_type": "product",
+            "document_id": "product-P1061",
+            "chunk_index": 0,
+            "content_hash": "4239605eba638d6c55ddbe5d5ee0d8414d6c9647df830e94a551e34d24470597",
+            "product_id": "P1061",
+            "brand": "Nike",
+            "category": "Running Shoes"
+          },
+          "distance": 0.2657243013381958,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03225806451612903,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 2,
+            "bm25": 2
+          },
+          "reranker_score": 9.364164352416992,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P9021-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 11096 INR\ncolor: \"beige\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"mesh\"\nsize: \"8\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"beige\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"mesh\", \"size\": \"8\", \"usage\": [\"running\", \"jogging\"]}",
+            "version": 1,
+            "product_id": "P9021",
+            "document_id": "product-P9021",
+            "category": "Running Shoes",
+            "source_type": "product",
+            "chunk_index": 0,
+            "source": "mongodb:products/P9021",
+            "brand": "Nike",
+            "content_hash": "9b88e4a9457b912b719abfbb34a50d8cb6fb80c9f7f1751e0c0099ad02ed1b49"
+          },
+          "distance": 0.26641273498535156,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.031746031746031744,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 3
+          },
+          "reranker_score": 9.34160041809082,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P6921-chunk-0000",
+          "document": "Product: Adidas Air Zoom Pegasus Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 3031 INR\ncolor: \"beige\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"6\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "source": "mongodb:products/P6921",
+            "attributes": "{\"color\": \"beige\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"mesh\", \"size\": \"6\", \"usage\": [\"running\", \"jogging\"]}",
+            "document_id": "product-P6921",
+            "chunk_index": 0,
+            "category": "Running Shoes",
+            "content_hash": "2b13ee8fc52c311b3bfd43af340a8fd5bd254d27b2a3e75fa6d913888767b80a",
+            "product_id": "P6921",
+            "version": 1,
+            "source_type": "product",
+            "brand": "Adidas"
+          },
+          "distance": 0.3061174154281616,
+          "rank": 7,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014925373134328358,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 7
+          },
+          "reranker_score": 8.398365020751953,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P8201-chunk-0000",
+          "document": "Product: Adidas Air Zoom Pegasus Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 2231 INR\ncolor: \"white\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"knit\"\nsize: \"9\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "brand": "Adidas",
+            "version": 1,
+            "product_id": "P8201",
+            "source_type": "product",
+            "attributes": "{\"color\": \"white\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"knit\", \"size\": \"9\", \"usage\": [\"running\", \"jogging\"]}",
+            "document_id": "product-P8201",
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "source": "mongodb:products/P8201",
+            "content_hash": "2eaf19b5c917331318840455935a1d52d533ef7215766fa99420d4d183ec96ae"
+          },
+          "distance": 0.306182861328125,
+          "rank": 8,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014705882352941176,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 8
+          },
+          "reranker_score": 8.377997398376465,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-fact-02",
+      "category": "product_facts",
+      "status": "completed",
+      "actual_answer": "Running Shoes.",
+      "retrieved_documents": [
+        "product-P1001-chunk-0000",
+        "product-P9021-chunk-0000",
+        "product-P1061-chunk-0000",
+        "product-P6921-chunk-0000",
+        "product-P4961-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P1001-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 5457 INR\ncolor: \"grey\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"11\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "version": 1,
+            "product_id": "P1001",
+            "source": "mongodb:products/P1001",
+            "document_id": "product-P1001",
+            "category": "Running Shoes",
+            "attributes": "{\"color\": \"grey\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"mesh\", \"size\": \"11\", \"usage\": [\"running\", \"jogging\"]}",
+            "brand": "Nike",
+            "source_type": "product",
+            "content_hash": "9817e9022c658481209476d556f6b32817851833c47c5725edffd661c358001c",
+            "chunk_index": 0
+          },
+          "distance": 0.24272769689559937,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03278688524590164,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 1,
+            "bm25": 1
+          },
+          "reranker_score": 9.331624984741211,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P9021-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 11096 INR\ncolor: \"beige\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"mesh\"\nsize: \"8\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "product_id": "P9021",
+            "content_hash": "9b88e4a9457b912b719abfbb34a50d8cb6fb80c9f7f1751e0c0099ad02ed1b49",
+            "chunk_index": 0,
+            "source": "mongodb:products/P9021",
+            "document_id": "product-P9021",
+            "version": 1,
+            "attributes": "{\"color\": \"beige\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"mesh\", \"size\": \"8\", \"usage\": [\"running\", \"jogging\"]}",
+            "category": "Running Shoes",
+            "source_type": "product",
+            "brand": "Nike"
+          },
+          "distance": 0.2544206976890564,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03200204813108039,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 2,
+            "bm25": 3
+          },
+          "reranker_score": 9.305782318115234,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P1061-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 15549 INR\ncolor: \"navy\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"7\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "brand": "Nike",
+            "source_type": "product",
+            "chunk_index": 0,
+            "document_id": "product-P1061",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"leather\", \"size\": \"7\", \"usage\": [\"running\", \"jogging\"]}",
+            "version": 1,
+            "content_hash": "4239605eba638d6c55ddbe5d5ee0d8414d6c9647df830e94a551e34d24470597",
+            "product_id": "P1061",
+            "source": "mongodb:products/P1061",
+            "category": "Running Shoes"
+          },
+          "distance": 0.2573503851890564,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03200204813108039,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 2
+          },
+          "reranker_score": 9.288704872131348,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P6921-chunk-0000",
+          "document": "Product: Adidas Air Zoom Pegasus Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 3031 INR\ncolor: \"beige\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"6\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "document_id": "product-P6921",
+            "source_type": "product",
+            "brand": "Adidas",
+            "version": 1,
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "product_id": "P6921",
+            "source": "mongodb:products/P6921",
+            "content_hash": "2b13ee8fc52c311b3bfd43af340a8fd5bd254d27b2a3e75fa6d913888767b80a",
+            "attributes": "{\"color\": \"beige\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"mesh\", \"size\": \"6\", \"usage\": [\"running\", \"jogging\"]}"
+          },
+          "distance": 0.2979193925857544,
+          "rank": 6,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015151515151515152,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 6
+          },
+          "reranker_score": 8.106609344482422,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P4961-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 15531 INR\ncolor: \"grey\"\nfeatures: [\"breathable\", \"lightweight\"]\nmaterial: \"leather\"\nsize: \"7\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "product_id": "P4961",
+            "source": "mongodb:products/P4961",
+            "document_id": "product-P4961",
+            "content_hash": "72abf16a9bfb8e3bc0e47c02b4a5d349e3aaf24eb3aa9e87e417735385a63710",
+            "brand": "Nike",
+            "version": 1,
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"grey\", \"features\": [\"breathable\", \"lightweight\"], \"material\": \"leather\", \"size\": \"7\", \"usage\": [\"running\", \"jogging\"]}",
+            "source_type": "product",
+            "category": "Running Shoes"
+          },
+          "distance": 0.29291629791259766,
+          "rank": 4,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03125,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 4,
+            "bm25": 4
+          },
+          "reranker_score": 8.093694686889648,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-fact-03",
+      "category": "product_facts",
+      "status": "completed",
+      "actual_answer": "Here are the available sizes for the Nike running shoes in the index (by model/color):\n\n- Nike Fresh Foam Runner Edition (navy): size 6\n- Nike Ultraboost Runner Edition (blue): size 8\n- Nike Gel Nimbus Edition (white): size 6\n- Nike Gel Nimbus (brown): size 12\n- Nike Fresh Foam Runner Edition (green): size 12\n\nIf you have a specific model in mind, tell me which one and I can provide more details or help check availability.",
+      "retrieved_documents": [
+        "product-P4621-chunk-0000",
+        "product-P1691-chunk-0000",
+        "product-P1521-chunk-0000",
+        "product-P9321-chunk-0000",
+        "product-P6211-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P4621-chunk-0000",
+          "document": "Product: Nike Fresh Foam Runner Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Fresh Foam Runner Edition designed for running, walking. Features include soft, lightweight, supportive.\nPrice: 9304 INR\ncolor: \"navy\"\nfeatures: [\"lightweight\", \"supportive\"]\nmaterial: \"mesh\"\nsize: \"6\"\nusage: [\"running\", \"walking\"]",
+          "metadata": {
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"navy\", \"features\": [\"lightweight\", \"supportive\"], \"material\": \"mesh\", \"size\": \"6\", \"usage\": [\"running\", \"walking\"]}",
+            "product_id": "P4621",
+            "source_type": "product",
+            "brand": "Nike",
+            "content_hash": "1e353b6c9ca808e419cc4d2ed2a0b6e38414afcdfca78d2621bdc9b822c7c500",
+            "document_id": "product-P4621",
+            "version": 1,
+            "source": "mongodb:products/P4621"
+          },
+          "distance": 0.48036378622055054,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.016129032258064516,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 2
+          },
+          "reranker_score": 4.121207237243652,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P1691-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner Edition designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 7911 INR\ncolor: \"blue\"\nfeatures: [\"cushioned\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"8\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "version": 1,
+            "attributes": "{\"color\": \"blue\", \"features\": [\"cushioned\", \"breathable\"], \"material\": \"leather\", \"size\": \"8\", \"usage\": [\"running\", \"training\"]}",
+            "source_type": "product",
+            "document_id": "product-P1691",
+            "content_hash": "f474d5e16099e8056a9a8cf4f274361635bd8fd298523af8116e109c44f27a75",
+            "category": "Running Shoes",
+            "product_id": "P1691",
+            "brand": "Nike",
+            "chunk_index": 0,
+            "source": "mongodb:products/P1691"
+          },
+          "distance": 0.47310370206832886,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.01639344262295082,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 1
+          },
+          "reranker_score": 4.030437469482422,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P1521-chunk-0000",
+          "document": "Product: Nike Gel Nimbus Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Gel Nimbus Edition designed for long-distance running, road running. Features include plush, stable, lightweight.\nPrice: 3076 INR\ncolor: \"white\"\nfeatures: [\"plush\", \"lightweight\"]\nmaterial: \"leather\"\nsize: \"6\"\nusage: [\"long-distance running\", \"road running\"]",
+          "metadata": {
+            "category": "Running Shoes",
+            "source": "mongodb:products/P1521",
+            "brand": "Nike",
+            "attributes": "{\"color\": \"white\", \"features\": [\"plush\", \"lightweight\"], \"material\": \"leather\", \"size\": \"6\", \"usage\": [\"long-distance running\", \"road running\"]}",
+            "document_id": "product-P1521",
+            "content_hash": "8354dc2edab0d91730724874d5e1209c8dd920f867c2f847e0419e44ab2e861e",
+            "source_type": "product",
+            "version": 1,
+            "chunk_index": 0,
+            "product_id": "P1521"
+          },
+          "score": 11.119404286187677,
+          "rank": 10,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014285714285714285,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 10
+          },
+          "reranker_score": 3.9972481727600098,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P9321-chunk-0000",
+          "document": "Product: Nike Gel Nimbus\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Gel Nimbus designed for long-distance running, road running. Features include plush, stable, lightweight.\nPrice: 3014 INR\ncolor: \"brown\"\nfeatures: [\"plush\", \"stable\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"long-distance running\", \"road running\"]",
+          "metadata": {
+            "source": "mongodb:products/P9321",
+            "attributes": "{\"color\": \"brown\", \"features\": [\"plush\", \"stable\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"long-distance running\", \"road running\"]}",
+            "product_id": "P9321",
+            "source_type": "product",
+            "brand": "Nike",
+            "document_id": "product-P9321",
+            "version": 1,
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "content_hash": "b739f6fc62c0be3c4c4fcd01f9fe541f309b45cf195b789a324866e3f91bbbd5"
+          },
+          "score": 11.252441263258689,
+          "rank": 4,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 4
+          },
+          "reranker_score": 3.958085060119629,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P6211-chunk-0000",
+          "document": "Product: Nike Fresh Foam Runner Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Fresh Foam Runner Edition designed for running, walking. Features include soft, lightweight, supportive.\nPrice: 12637 INR\ncolor: \"green\"\nfeatures: [\"supportive\", \"lightweight\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"running\", \"walking\"]",
+          "metadata": {
+            "source_type": "product",
+            "source": "mongodb:products/P6211",
+            "attributes": "{\"color\": \"green\", \"features\": [\"supportive\", \"lightweight\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"running\", \"walking\"]}",
+            "version": 1,
+            "document_id": "product-P6211",
+            "brand": "Nike",
+            "product_id": "P6211",
+            "chunk_index": 0,
+            "category": "Running Shoes",
+            "content_hash": "a0ab6a50ee481f561d40ef330e7eb20cc373104b96bd706622bc451d02d34581"
+          },
+          "distance": 0.4813128113746643,
+          "rank": 6,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015151515151515152,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 6
+          },
+          "reranker_score": 3.8130414485931396,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-fact-04",
+      "category": "product_facts",
+      "status": "completed",
+      "actual_answer": "Nike Air Zoom Pegasus Lite (Nike)\n- Type: Running shoe designed for running and jogging\n- Key features: Lightweight, cushioned, breathable\n- Variants (examples from available data):\n  - Grey, size 11, mesh material — 5457 INR\n  - Navy, size 7, leather material — 15549 INR\n  - Beige, size 8, mesh material — 11096 INR\n- Colors available in data: grey, navy, beige\n- Materials seen: mesh, leather (also knit in another brand variant, but Nike variants shown use mesh or leather)\n\nIn short: a lightweight, cushioned, breathable running shoe lineup with multiple color/size/material variants and a price range depending on variant.",
+      "retrieved_documents": [
+        "product-P1001-chunk-0000",
+        "product-P1061-chunk-0000",
+        "product-P9021-chunk-0000",
+        "product-P8201-chunk-0000",
+        "product-P6921-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P1001-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 5457 INR\ncolor: \"grey\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"11\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "category": "Running Shoes",
+            "document_id": "product-P1001",
+            "product_id": "P1001",
+            "source_type": "product",
+            "version": 1,
+            "attributes": "{\"color\": \"grey\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"mesh\", \"size\": \"11\", \"usage\": [\"running\", \"jogging\"]}",
+            "brand": "Nike",
+            "chunk_index": 0,
+            "source": "mongodb:products/P1001",
+            "content_hash": "9817e9022c658481209476d556f6b32817851833c47c5725edffd661c358001c"
+          },
+          "distance": 0.3027433156967163,
+          "rank": 1,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03278688524590164,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 1,
+            "bm25": 1
+          },
+          "reranker_score": 6.781401634216309,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P1061-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 15549 INR\ncolor: \"navy\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"7\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "brand": "Nike",
+            "source": "mongodb:products/P1061",
+            "version": 1,
+            "category": "Running Shoes",
+            "content_hash": "4239605eba638d6c55ddbe5d5ee0d8414d6c9647df830e94a551e34d24470597",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"leather\", \"size\": \"7\", \"usage\": [\"running\", \"jogging\"]}",
+            "document_id": "product-P1061",
+            "product_id": "P1061",
+            "source_type": "product",
+            "chunk_index": 0
+          },
+          "distance": 0.30923306941986084,
+          "rank": 2,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.03225806451612903,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 2,
+            "bm25": 2
+          },
+          "reranker_score": 6.7436676025390625,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P9021-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Lite\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 11096 INR\ncolor: \"beige\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"mesh\"\nsize: \"8\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "source": "mongodb:products/P9021",
+            "product_id": "P9021",
+            "chunk_index": 0,
+            "brand": "Nike",
+            "source_type": "product",
+            "attributes": "{\"color\": \"beige\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"mesh\", \"size\": \"8\", \"usage\": [\"running\", \"jogging\"]}",
+            "document_id": "product-P9021",
+            "category": "Running Shoes",
+            "version": 1,
+            "content_hash": "9b88e4a9457b912b719abfbb34a50d8cb6fb80c9f7f1751e0c0099ad02ed1b49"
+          },
+          "distance": 0.3168119192123413,
+          "rank": 3,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.031746031746031744,
+          "retrieval_sources": [
+            "semantic",
+            "bm25"
+          ],
+          "source_ranks": {
+            "semantic": 3,
+            "bm25": 3
+          },
+          "reranker_score": 6.728265285491943,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P8201-chunk-0000",
+          "document": "Product: Adidas Air Zoom Pegasus Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 2231 INR\ncolor: \"white\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"knit\"\nsize: \"9\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "document_id": "product-P8201",
+            "version": 1,
+            "chunk_index": 0,
+            "attributes": "{\"color\": \"white\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"knit\", \"size\": \"9\", \"usage\": [\"running\", \"jogging\"]}",
+            "source": "mongodb:products/P8201",
+            "content_hash": "2eaf19b5c917331318840455935a1d52d533ef7215766fa99420d4d183ec96ae",
+            "product_id": "P8201",
+            "source_type": "product",
+            "brand": "Adidas",
+            "category": "Running Shoes"
+          },
+          "distance": 0.35257381200790405,
+          "rank": 4,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015625,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 4
+          },
+          "reranker_score": 5.5763044357299805,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P6921-chunk-0000",
+          "document": "Product: Adidas Air Zoom Pegasus Lite\nBrand: Adidas\nCategory: Running Shoes\nDescription: Adidas Air Zoom Pegasus Lite designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 3031 INR\ncolor: \"beige\"\nfeatures: [\"lightweight\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"6\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "document_id": "product-P6921",
+            "product_id": "P6921",
+            "chunk_index": 0,
+            "version": 1,
+            "content_hash": "2b13ee8fc52c311b3bfd43af340a8fd5bd254d27b2a3e75fa6d913888767b80a",
+            "source": "mongodb:products/P6921",
+            "category": "Running Shoes",
+            "attributes": "{\"color\": \"beige\", \"features\": [\"lightweight\", \"breathable\"], \"material\": \"mesh\", \"size\": \"6\", \"usage\": [\"running\", \"jogging\"]}",
+            "source_type": "product",
+            "brand": "Adidas"
+          },
+          "distance": 0.35594308376312256,
+          "rank": 6,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.015151515151515152,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 6
+          },
+          "reranker_score": 5.568720817565918,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    },
+    {
+      "case_id": "eval-fact-05",
+      "category": "product_facts",
+      "status": "completed",
+      "actual_answer": "No. The catalog evidence provided lists product details (name, price, color, size, material, usage) but does not include any stock or availability information. If you want, share the exact variant (e.g., Nike Ultraboost Runner Edition in blue, size 8) and I can confirm what the catalog says about that variant, noting that stock status isn’t included.",
+      "retrieved_documents": [
+        "product-P1691-chunk-0000",
+        "product-P6651-chunk-0000",
+        "product-P5841-chunk-0000",
+        "product-P3851-chunk-0000",
+        "product-P7211-chunk-0000"
+      ],
+      "retrieved_evidence": [
+        {
+          "id": "product-P1691-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner Edition designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 7911 INR\ncolor: \"blue\"\nfeatures: [\"cushioned\", \"breathable\"]\nmaterial: \"leather\"\nsize: \"8\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "product_id": "P1691",
+            "document_id": "product-P1691",
+            "content_hash": "f474d5e16099e8056a9a8cf4f274361635bd8fd298523af8116e109c44f27a75",
+            "brand": "Nike",
+            "attributes": "{\"color\": \"blue\", \"features\": [\"cushioned\", \"breathable\"], \"material\": \"leather\", \"size\": \"8\", \"usage\": [\"running\", \"training\"]}",
+            "source": "mongodb:products/P1691",
+            "chunk_index": 0,
+            "category": "Running Shoes",
+            "source_type": "product",
+            "version": 1
+          },
+          "score": 5.753853924204713,
+          "rank": 10,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.014285714285714285,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 10
+          },
+          "reranker_score": -7.485288619995117,
+          "reranker_rank": 1,
+          "final_rank": 1
+        },
+        {
+          "id": "product-P6651-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 16338 INR\ncolor: \"white\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"synthetic\"\nsize: \"8\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "source": "mongodb:products/P6651",
+            "content_hash": "9c71d1d20050b880a99a37f7c6da82de604b5bd338ed656ff2a751f1d45fa026",
+            "document_id": "product-P6651",
+            "product_id": "P6651",
+            "source_type": "product",
+            "brand": "Nike",
+            "attributes": "{\"color\": \"white\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"synthetic\", \"size\": \"8\", \"usage\": [\"running\", \"training\"]}",
+            "version": 1,
+            "category": "Running Shoes",
+            "chunk_index": 0
+          },
+          "score": 5.821358972472268,
+          "rank": 6,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015151515151515152,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 6
+          },
+          "reranker_score": -7.521543502807617,
+          "reranker_rank": 2,
+          "final_rank": 2
+        },
+        {
+          "id": "product-P5841-chunk-0000",
+          "document": "Product: Nike Ultraboost Runner\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Ultraboost Runner designed for running, training. Features include responsive, cushioned, breathable.\nPrice: 9243 INR\ncolor: \"navy\"\nfeatures: [\"responsive\", \"breathable\"]\nmaterial: \"mesh\"\nsize: \"12\"\nusage: [\"running\", \"training\"]",
+          "metadata": {
+            "chunk_index": 0,
+            "product_id": "P5841",
+            "source": "mongodb:products/P5841",
+            "brand": "Nike",
+            "category": "Running Shoes",
+            "content_hash": "0b830a84c942a7653684c4de57c60681e763338adc1981f4f10355df2abecf59",
+            "version": 1,
+            "source_type": "product",
+            "attributes": "{\"color\": \"navy\", \"features\": [\"responsive\", \"breathable\"], \"material\": \"mesh\", \"size\": \"12\", \"usage\": [\"running\", \"training\"]}",
+            "document_id": "product-P5841"
+          },
+          "score": 5.821358972472268,
+          "rank": 5,
+          "retrieval_source": "bm25",
+          "rrf_score": 0.015384615384615385,
+          "retrieval_sources": [
+            "bm25"
+          ],
+          "source_ranks": {
+            "bm25": 5
+          },
+          "reranker_score": -7.615043640136719,
+          "reranker_rank": 3,
+          "final_rank": 3
+        },
+        {
+          "id": "product-P3851-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Edition designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 13899 INR\ncolor: \"pink\"\nfeatures: [\"lightweight\", \"cushioned\"]\nmaterial: \"knit\"\nsize: \"8\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "attributes": "{\"color\": \"pink\", \"features\": [\"lightweight\", \"cushioned\"], \"material\": \"knit\", \"size\": \"8\", \"usage\": [\"running\", \"jogging\"]}",
+            "brand": "Nike",
+            "category": "Running Shoes",
+            "chunk_index": 0,
+            "document_id": "product-P3851",
+            "version": 1,
+            "source": "mongodb:products/P3851",
+            "source_type": "product",
+            "product_id": "P3851",
+            "content_hash": "b5f3e870404a9290e162ada48b8549e7c0c661e457b93a70022c6a1af9981dc8"
+          },
+          "distance": 0.5795828104019165,
+          "rank": 9,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014492753623188406,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 9
+          },
+          "reranker_score": -7.641583442687988,
+          "reranker_rank": 4,
+          "final_rank": 4
+        },
+        {
+          "id": "product-P7211-chunk-0000",
+          "document": "Product: Nike Air Zoom Pegasus Edition\nBrand: Nike\nCategory: Running Shoes\nDescription: Nike Air Zoom Pegasus Edition designed for running, jogging. Features include lightweight, cushioned, breathable.\nPrice: 4164 INR\ncolor: \"blue\"\nfeatures: [\"cushioned\", \"lightweight\"]\nmaterial: \"knit\"\nsize: \"8\"\nusage: [\"running\", \"jogging\"]",
+          "metadata": {
+            "product_id": "P7211",
+            "brand": "Nike",
+            "content_hash": "b8d19f9edb14869481277ae24f1e098ab01bab7930fa6df1a8aa5a44babbbf97",
+            "source": "mongodb:products/P7211",
+            "chunk_index": 0,
+            "version": 1,
+            "document_id": "product-P7211",
+            "category": "Running Shoes",
+            "source_type": "product",
+            "attributes": "{\"color\": \"blue\", \"features\": [\"cushioned\", \"lightweight\"], \"material\": \"knit\", \"size\": \"8\", \"usage\": [\"running\", \"jogging\"]}"
+          },
+          "distance": 0.5800119638442993,
+          "rank": 10,
+          "retrieval_source": "semantic",
+          "rrf_score": 0.014285714285714285,
+          "retrieval_sources": [
+            "semantic"
+          ],
+          "source_ranks": {
+            "semantic": 10
+          },
+          "reranker_score": -7.650003433227539,
+          "reranker_rank": 5,
+          "final_rank": 5
+        }
+      ],
+      "tool_trace": [],
+      "judge": null
+    }
+  ],
+  "summary": {
+    "total_cases": 5,
+    "completed": 5,
+    "failed": 0,
+    "success_rate": 1.0
+  }
+}

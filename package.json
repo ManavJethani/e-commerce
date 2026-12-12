@@ -7,7 +7,10 @@
   "scripts": {
     "dev": "concurrently -n client,server -c cyan,magenta \"vite\" \"node server/index.js\"",
     "dev:server": "node server/index.js",
-    "mcp:orders": "node server/mcp/order-server.js",
+    "seed:products": "node server/seed-products.js",
+    "embed:products": "node --experimental-strip-types server/services/embeddingGeneration.ts",
+    "test:mcp": "node --test server/mcp-server/order-server/*.test.js",
+    "chroma:start": "chroma run --path ./chroma-data --host 127.0.0.1 --port 8000",
     "build": "vite build",
     "start": "node server/index.js"
   },
@@ -15,11 +18,15 @@
   "license": "ISC",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
+    "@openai/agents": "^0.22.0",
+    "chromadb": "^3.5.0",
     "dotenv": "^18.0.10",
     "mongoose": "^9.13.1",
     "openai": "^7.65.0",
+    "plotly.js-dist-min": "^4.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-plotly.js": "^4.1.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

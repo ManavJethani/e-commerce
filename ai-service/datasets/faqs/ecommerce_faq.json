@@ -1,0 +1,14 @@
+[
+  {
+    "document_id": "faq-refund-001",
+    "source_type": "faq",
+    "content": "How are refunds processed? Approved refunds are sent to the original payment method. The processing time depends on the payment provider.",
+    "metadata": {"category": "refunds"}
+  },
+  {
+    "document_id": "faq-order-001",
+    "source_type": "faq",
+    "content": "How can I track my order? Customers can check their latest shipment status using their order number.",
+    "metadata": {"category": "order_tracking"}
+  }
+]

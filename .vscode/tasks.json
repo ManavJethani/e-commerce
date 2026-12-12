@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start AI service",
+			"type": "shell",
+			"command": "cd /Users/manavjethani/mcp-practice/ai-service && source .venv/bin/activate && uvicorn app.main:app --reload --port 8000",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Start Node and UI",
+			"type": "shell",
+			"command": "npm run dev",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
